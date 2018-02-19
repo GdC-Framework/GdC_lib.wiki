@@ -1,6 +1,9 @@
 # Présentation
 **GDC_fnc_extraInit** donne la possibilité aux joueurs de finir la mission en appelant un extraction héliportée pilotée par l'IA et pour laquelle il peuvent définir une LZ.  
 L'hélico peut être appelé par n'importe quel joueur à condition qu'il dispose de la bonne radio ACRE réglée sur le bon canal. Lorsque c'est le cas, une action apparait dans menu d’interaction sur soi de ACE du joueur. Lorsqu'il utilise cette dernière, il ne lui reste plus qu'à ouvrir sa carte et à cliquer à l'endroit désiré pour désigner la LZ. Il est ensuite possible d'annuler l'extraction via le menu d’interaction sur soi de ACE. Une fois que tout le monde est à bord, utilisez l'action molette "Partir" pour indiquer à l'hélico qu'il peut décoller.
+
+Une vidéo de démonstration :  
+https://youtu.be/Hbt4jVeN0nY
 # Function Header
 	Author: Sparfell
 

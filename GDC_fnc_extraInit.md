@@ -36,7 +36,7 @@ A lancer depuis le init.sqf ou le initplayerlocal.sqf
 La fonctions avec les paramètres optionnels par défaut donne ça :  
 `["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",[0,0,0],true] call GDC_fnc_extraInit;`  
 Ce qui revient donc à écrire ça :  
-`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F"] call GDC_fnc_extraInit;` 
+`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F"] call GDC_fnc_extraInit;`  
 Dans ce cas, la position de spawn de l'hélico est aléatoire et l'extraction met fin à la mission.  
 
 Dans le cas ci-dessous, le marqueur "mk_obj" est placé sur l'objectif ennemi, la position de spawn de l'hélicoptère est définie telle que la position de la LZ choisie par le joueur est sur le segment qui relie "mk_obj" à la position de spawn de l'hélicoptère.  

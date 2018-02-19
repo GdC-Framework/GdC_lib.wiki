@@ -33,7 +33,7 @@ A lancer depuis le init.sqf ou le initplayerlocal.sqf
 4. _(optionnel)_ **ARRAY** ou **STRING** - Si c'est un ARRAY [x,y,z] cela correspond à la position de spawn de l'hélico (si [0,0,0] position aléatoire). Si c'est un STRING "", ce doit être un nom de marqueur, dans ce cas la position de spawn est choisie à l'opposé de la position de ce marqueur par rapport à la position de la LZ choisie par le joueur. Cela permet d'éviter que l'hélico arrive en survolant la principale zone ennemie.
 5. _(optionnel)_ **BOOL** - Permet de couper automatiquement la mission si true: L'extraction met fin à la mission; si false: l'hélicoptère revient se poser sur sa position de spawn (dans ce cas il vaut mieux avoir défini cette position dans le paramètre 4)
 ### Exemples
-La fonctions avec les paramètres optionnels par défaut donne ça :  
+La fonction avec les paramètres optionnels par défaut donne ça :  
 `["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",[0,0,0],true] call GDC_fnc_extraInit;`  
 Ce qui revient donc à écrire ça :  
 `["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F"] call GDC_fnc_extraInit;`  

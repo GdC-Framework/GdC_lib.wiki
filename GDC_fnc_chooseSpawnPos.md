@@ -31,7 +31,7 @@ Seul le premier paramètre est obligatoire, tous les autres sont optionnels.
 5. _(optionnel)_ **NUMBER** - Distance max entre la position sélectionnée pour un objet déplacé et la position du marqueur (plus le chiffre est élevé plus les éléments déplacés sont dispersés).
 6. _(optionnel)_ **NUMBER** - Distance min entre la position sélectionnée pour un objet déplacé et les objets du terrain à proximité (permet de sécuriser les éléments déplacés afin qu'il ne soient pas dans des objets).
 ### Exemples
-La fonctions avec les paramètres optionnels par défaut donne ça :  
+La fonction avec les paramètres optionnels par défaut donne ça :  
 `["mk_spawn",[],"SERGEANT",[],1,30,4] call GDC_fnc_chooseSpawnPos;`  
 Ce qui revient donc à écrire ça :  
 `["mk_spawn"] call GDC_fnc_chooseSpawnPos;`  

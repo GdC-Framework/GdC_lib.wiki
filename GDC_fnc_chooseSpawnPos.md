@@ -20,7 +20,7 @@ Il est possible de modifier l'effet de la fonction au moyen de plusieurs paramè
 	Returns:
 	nothing
 # Utilisation
-A lancer depuis le init.sqf
+A lancer depuis le init.sqf  
 Seul le premier paramètre est obligatoire, tous les autres sont optionnels.
 ### Paramètres
 0. **STRING** - Nom du marqueur qui pourra être déplacé par les joueurs pendant le briefing. Ce marqueur définit ensuite la position de spawn des joueurs.

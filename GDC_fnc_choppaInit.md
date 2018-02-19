@@ -32,7 +32,7 @@ A lancer depuis le init.sqf
 5. _(optionnel)_ **NUMBER** - direction de l'hélicoptère au spawn
 6. _(optionnel)_ **BOOL** - l'hélicoptère peut-il être détruit ? (oui:true ou non:false)
 ### Exemples
-La fonctions avec les paramètres optionnels par défaut donne ça :  
+La fonction avec les paramètres optionnels par défaut donne ça :  
 `["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",(MarkerPos "mk_spawnHelico"),0,false] call GDC_fnc_choppaInit;`  
 Ce qui revient donc à écrire ça :  
 `["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",(MarkerPos "mk_spawnHelico")] call GDC_fnc_choppaInit;`  

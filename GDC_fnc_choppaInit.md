@@ -1,6 +1,7 @@
 # Présentation
 **GDC_fnc_choppaInit** fournit aux joueurs un hélicoptère de transport piloté par l'IA qui est disponible pendant toute la mission et qui peut être commandé à distance.  
-L'hélico peut être contacté par n'importe quel joueur à condition qu'il dispose de la bonne radio ACRE réglée sur le bon canal. Lorsque c'est le cas, une action apparait dans menu d’interaction sur soi de ACE du joueur. Lorsqu'il utilise cette dernière, il ne lui reste plus qu'à ouvrir sa carte et à cliquer à l'endroit désiré pour désigner l'endroit où doit se poser l'hélicoptère. Si une nouvelle LZ est attribuée alors que l'hélico est encore en vol, celui-ci modifie sa route et va se poser sur la nouvelle LZ.  
+L'hélico peut être contacté par n'importe quel joueur à condition qu'il dispose de la bonne radio ACRE réglée sur le bon canal. Lorsque c'est le cas, une action apparait dans menu d’interaction sur soi de ACE du joueur. Lorsqu'il utilise cette dernière, il ne lui reste plus qu'à ouvrir sa carte et à cliquer à l'endroit désiré pour désigner l'endroit où doit se poser l'hélicoptère.  
+Si une nouvelle LZ est attribuée alors que l'hélico est encore en vol, celui-ci modifie sa route et va se poser sur la nouvelle LZ.  
 Les joueurs peuvent aussi donner des ordres à l'hélicoptère lorsqu'ils sont à son bord et ce sans avoir besoin de la bonne radio ACRE.
 # Function Header
 	Author: Sparfell

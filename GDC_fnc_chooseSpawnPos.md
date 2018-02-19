@@ -1,10 +1,9 @@
 # Présentation
-**GDC_fnc_chooseSpawnPos** est une fonction qui permet de laisser les joueurs choisir leur zone d'insertion selon certains critères.
-Pendant le briefing, les joueurs peuvent déplacer un marqueur au moyen du bouton gauche souris (comme dans les missions cache cash) et au lancement de la mission, tous les joueurs sont déplacés à proximité du marqueur.
-Il est possible de modifier l'effet de la fonction au moyen de plusieurs paramètres.
+**GDC_fnc_chooseSpawnPos** est une fonction qui permet de laisser les joueurs choisir leur zone d'insertion selon certains critères.  
+Pendant le briefing, les joueurs peuvent déplacer un marqueur au moyen du bouton gauche souris (comme dans les missions cache cash) et au lancement de la mission, tous les joueurs sont déplacés à proximité du marqueur.  
+Il est possible de modifier l'effet de la fonction au moyen de plusieurs paramètres.  
 # Function Header
-`
-Author: Sparfell
+	Author: Sparfell
 
 	Description:
 	this function will allow the players to choose their spawn position during the briefing by moving a marker on the map using leftmousebutton
@@ -20,7 +19,6 @@ Author: Sparfell
 
 	Returns:
 	nothing
-`
 # Utilisation
 A lancer depuis le init.sqf
 Seul le premier paramètre est obligatoire, tous les autres sont optionnels.
@@ -33,11 +31,13 @@ Seul le premier paramètre est obligatoire, tous les autres sont optionnels.
 5. _(optionnel)_ **NUMBER** - Distance max entre la position sélectionnée pour un objet déplacé et la position du marqueur (plus le chiffre est élevé plus les éléments déplacés sont dispersés).
 6. _(optionnel)_ **NUMBER** - Distance min entre la position sélectionnée pour un objet déplacé et les objets du terrain à proximité (permet de sécuriser les éléments déplacés afin qu'il ne soient pas dans des objets).
 ### Exemples
-La fonctions avec les paramètres optionnels par défaut donne ça :
-`["mk_spawn",[],"SERGEANT",[],1,30,4] call GDC_fnc_chooseSpawnPos;`
-Ce qui revient donc à écrire ça : 
-`["mk_spawn"] call GDC_fnc_chooseSpawnPos;`
-Si je veux définir juste le 4e paramètres (zones blacklistées), j'écris ça : 
-`["mk_spawn",[],"SERGEANT",["mk_airport",trg_ville]] call GDC_fnc_chooseSpawnPos;`
-Dans le cas ci-dessous, les joueurs sont dans des bateaux donc seuls les bateaux sont déplacés, il n'y a pas de zones blacklistées mais le marqueur ne peut être placé que sur la mer : 
-`["mk_spawn",[boat_1,boat_2],"SERGEANT",[],2] call GDC_fnc_chooseSpawnPos;`
+La fonctions avec les paramètres optionnels par défaut donne ça :  
+`["mk_spawn",[],"SERGEANT",[],1,30,4] call GDC_fnc_chooseSpawnPos;`  
+Ce qui revient donc à écrire ça :  
+`["mk_spawn"] call GDC_fnc_chooseSpawnPos;`  
+
+Si je veux définir juste le 4e paramètres (zones blacklistées), j'écris ça :  
+`["mk_spawn",[],"SERGEANT",["mk_airport",trg_ville]] call GDC_fnc_chooseSpawnPos;`  
+
+Dans le cas ci-dessous, les joueurs sont dans des bateaux donc seuls les bateaux sont déplacés, il n'y a pas de zones blacklistées mais le marqueur ne peut être placé que sur la mer :  
+`["mk_spawn",[boat_1,boat_2],"SERGEANT",[],2] call GDC_fnc_chooseSpawnPos;`  

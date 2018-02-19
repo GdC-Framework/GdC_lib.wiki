@@ -23,12 +23,12 @@ L'hélico peut être appelé par n'importe quel joueur à condition qu'il dispos
 # Utilisation
 A lancer depuis le init.sqf ou le initplayerlocal.sqf
 ### Paramètres
-0. STRING - classname de la radio ACRE nécessaire pour appeler l'hélico d'extraction (ACRE_PRC343,ACRE_PRC148,...).
-1. NUMBER - numéro du canal nécessaire pour appeler l'hélico d'extraction.
-2. SIDE - camp de l'hélicoptère d'extraction (blufor,opfor,independent,civilian) (en général, mettre le même camp que les joueurs).
-3. STRING - classname de l'hélicoptère choisit
-4. (optionnel) ARRAY ou STRING - Si c'est un ARRAY [x,y,z] cela correspond à la position de spawn de l'hélico (si [0,0,0] position aléatoire). Si c'est un STRING "", ce doit être un nom de marqueur, dans ce cas la position de spawn est choisie à l'opposé de la position de ce marqueur par rapport à la position de la LZ choisie par le joueur. Cela permet d'éviter que l'hélico arrive en survolant la principale zone ennemie.
-5. (optionnel) BOOL - Permet de couper automatiquement la mission si true: L'extraction met fin à la mission; si false: l'hélicoptère revient se poser sur sa position de spawn (dans ce cas il vaut mieux avoir défini cette position dans le paramètre 4)
+0. **STRING** - classname de la radio ACRE nécessaire pour appeler l'hélico d'extraction (ACRE_PRC343,ACRE_PRC148,...).
+1. **NUMBER** - numéro du canal nécessaire pour appeler l'hélico d'extraction.
+2. **SIDE** - camp de l'hélicoptère d'extraction (blufor,opfor,independent,civilian) (en général, mettre le même camp que les joueurs).
+3. **STRING** - classname de l'hélicoptère choisit
+4. _(optionnel)_ **ARRAY** ou **STRING** - Si c'est un ARRAY [x,y,z] cela correspond à la position de spawn de l'hélico (si [0,0,0] position aléatoire). Si c'est un STRING "", ce doit être un nom de marqueur, dans ce cas la position de spawn est choisie à l'opposé de la position de ce marqueur par rapport à la position de la LZ choisie par le joueur. Cela permet d'éviter que l'hélico arrive en survolant la principale zone ennemie.
+5. _(optionnel)_ **BOOL** - Permet de couper automatiquement la mission si true: L'extraction met fin à la mission; si false: l'hélicoptère revient se poser sur sa position de spawn (dans ce cas il vaut mieux avoir défini cette position dans le paramètre 4)
 ### Exemples
 La fonctions avec les paramètres optionnels par défaut donne ça :  
 `["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",[0,0,0],true] call GDC_fnc_extraInit;`  

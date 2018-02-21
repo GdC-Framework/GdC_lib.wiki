@@ -1,5 +1,5 @@
 # Présentation
-**GDC_fnc_choppaInit** fournit aux joueurs un hélicoptère de transport piloté par l'IA qui est disponible pendant toute la mission et qui peut être commandé à distance.  
+**GDC_fnc_choppa** fournit aux joueurs un hélicoptère de transport piloté par l'IA qui est disponible pendant toute la mission et qui peut être commandé à distance.  
 L'hélico peut être contacté par n'importe quel joueur à condition qu'il dispose de la bonne radio ACRE réglée sur le bon canal. Lorsque c'est le cas, une action apparait dans menu d’interaction sur soi de ACE du joueur. Lorsqu'il utilise cette dernière, il ne lui reste plus qu'à ouvrir sa carte et à cliquer à l'endroit désiré pour désigner l'endroit où doit se poser l'hélicoptère.  
 Si une nouvelle LZ est attribuée alors que l'hélico est encore en vol, celui-ci modifie sa route et va se poser sur la nouvelle LZ.  
 Les joueurs peuvent aussi donner des ordres à l'hélicoptère lorsqu'ils sont à son bord et ce sans avoir besoin de la bonne radio ACRE.
@@ -20,7 +20,7 @@ Les joueurs peuvent aussi donner des ordres à l'hélicoptère lorsqu'ils sont �
 		6 (Optional): BOOL - the helicopter can be destroyed (default: false)
 
 	Returns:
-	OBJECT - created hélicopter
+	nothing
 # Utilisation
 A lancer depuis le init.sqf
 ### Paramètres
@@ -33,10 +33,10 @@ A lancer depuis le init.sqf
 6. _(optionnel)_ **BOOL** - l'hélicoptère peut-il être détruit ? (oui:true ou non:false)
 ### Exemples
 La fonction avec les paramètres optionnels par défaut donne ça :  
-`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",(MarkerPos "mk_spawnHelico"),0,false] call GDC_fnc_choppaInit;`  
+`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",(MarkerPos "mk_spawnHelico"),0,false] call GDC_fnc_choppa;`  
 Ce qui revient donc à écrire ça :  
-`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",(MarkerPos "mk_spawnHelico")] call GDC_fnc_choppaInit;`  
+`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",(MarkerPos "mk_spawnHelico")] call GDC_fnc_choppa;`  
 Dans ce cas, l'hélico spawn sur la position du marqueur nommé "mk_spawnHelico", face au nord et il ne peut pas être détruit.
 
 Dans le cas ci-dessous, l'hélico spawn sur la position [6489.52,10672.9,0] face à l'azimuth 83 et il peut être détruit :  
-`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",[6489.52,10672.9,0],83,true] call GDC_fnc_choppaInit;` 
+`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",[6489.52,10672.9,0],83,true] call GDC_fnc_choppa;` 

@@ -1,5 +1,5 @@
 # Présentation
-**GDC_fnc_extraInit** donne la possibilité aux joueurs de finir la mission en appelant un extraction héliportée pilotée par l'IA et pour laquelle il peuvent définir une LZ.  
+**GDC_fnc_extra** donne la possibilité aux joueurs de finir la mission en appelant un extraction héliportée pilotée par l'IA et pour laquelle il peuvent définir une LZ.  
 L'hélico peut être appelé par n'importe quel joueur à condition qu'il dispose de la bonne radio ACRE réglée sur le bon canal. Lorsque c'est le cas, une action apparait dans menu d’interaction sur soi de ACE du joueur. Lorsqu'il utilise cette dernière, il ne lui reste plus qu'à ouvrir sa carte et à cliquer à l'endroit désiré pour désigner la LZ. Il est ensuite possible d'annuler l'extraction via le menu d’interaction sur soi de ACE. Une fois que tout le monde est à bord, utilisez l'action molette "Partir" pour indiquer à l'hélico qu'il peut décoller.
 
 Une vidéo de démonstration :  
@@ -34,11 +34,11 @@ A lancer depuis le init.sqf ou le initplayerlocal.sqf
 5. _(optionnel)_ **BOOL** - Permet de couper automatiquement la mission si true: L'extraction met fin à la mission; si false: l'hélicoptère revient se poser sur sa position de spawn (dans ce cas il vaut mieux avoir défini cette position dans le paramètre 4)
 ### Exemples
 La fonction avec les paramètres optionnels par défaut donne ça :  
-`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",[0,0,0],true] call GDC_fnc_extraInit;`  
+`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",[0,0,0],true] call GDC_fnc_extra;`  
 Ce qui revient donc à écrire ça :  
-`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F"] call GDC_fnc_extraInit;`  
+`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F"] call GDC_fnc_extra;`  
 Dans ce cas, la position de spawn de l'hélico est aléatoire et l'extraction met fin à la mission.  
 
 Dans le cas ci-dessous, le marqueur "mk_obj" est placé sur l'objectif ennemi, la position de spawn de l'hélicoptère est définie telle que la position de la LZ choisie par le joueur est sur le segment qui relie "mk_obj" à la position de spawn de l'hélicoptère.  
 ("mk_obj" --- LZ --- SpawnHelico)  
-`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F","mk_obj"] call GDC_fnc_extraInit;`
+`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F","mk_obj"] call GDC_fnc_extra;`

@@ -54,7 +54,7 @@ Dans le cas ci-dessous, on fait un saut LALO sans GPS à 300m et la position de 
 Dans le cas ci-dessous, on fait un saut HALO avec GPS à 4000m, les joueurs s'éjectent manuellement et ils choisissent la DZ mais deux zones sont blacklistées (un marqueur et un trigger).  
 `[nom_de_objet,"",true,false,false,"B_T_VTOL_01_infantry_F",4000,["mkz_zone_interdite",trg_zone_interdite]] call GDC_fnc_halo;`  
 ### Avion compatibles
-Actuellement tous avions ci-dessous sont certifiés compatibles avec le script :  
+Actuellement tous les avions ci-dessous sont certifiés compatibles avec le script :  
 
 	Blackfish vanilla
 		"B_T_VTOL_01_infantry_F"

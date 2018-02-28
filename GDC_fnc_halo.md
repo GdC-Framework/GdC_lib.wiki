@@ -1,7 +1,7 @@
 # Présentation
 **GDC_fnc_halo** donne la possibilité aux joueurs de procéder à une insertion parachutée en début de mission.  
 Il est possible de paramétrer le type de saut : HALO, HAHO, LALO.
-Seuls les joueurs présents dans une zone précise sont affectés par le saut ce qui permet de n'avoir qu'une partie d'entre eux qui participent au saut.
+Seuls les joueurs présents dans une zone précise sont affectés par le saut ce qui permet de n'avoir qu'une partie d'entre eux qui participent au saut.  
 Selon le réglage choisi, les joueurs peuvent aussi choisir eux-même la DZ (Drop Zone).
 
 Une vidéo de démonstration de saut LALO :  

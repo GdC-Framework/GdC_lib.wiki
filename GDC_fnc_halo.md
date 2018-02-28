@@ -38,8 +38,8 @@ A lancer depuis le init.sqf
 5. _(optionnel)_ **STRING** - classname de l'avion (default: "RHS_C130J").
 6. _(optionnel)_ **NUMBER** - altitude de vol de l'avion (si -1 le plafond ASL max de l'avion est utilisé et si c'est un saut LALO, l'altitude sera 300m ATL) (default: -1).
 7. _(optionnel)_ **ARRAY** de STRING et/ou d'OBJECT - Zones blacklistées (le joueur ne peut pas mettre le marqueur de DZ dans ces zones). Peut être un nom de marqueur (entre "") ou un nom de trigger. (default: []).
-8. _(optionnel)_ **ARRAY** - position de la DZ définie par le créateur de mission (les joueurs ne peuvent donc pas choisir la DZ)(si [0,0,0] les joueurs peuvent choisir la DZ)(default: [0,0,0]).
-9. _(optionnel)_ **ARRAY** - position de spawn de l'avion définie par le créateur de mission (si [0,0,0] la position est aléatoire)(default: [0,0,0]).
+8. _(optionnel)_ **ARRAY** - position de la DZ définie par le créateur de mission (les joueurs ne peuvent donc pas choisir la DZ) (si [0,0,0] les joueurs peuvent choisir la DZ) (default: [0,0,0]).
+9. _(optionnel)_ **ARRAY** - position de spawn de l'avion définie par le créateur de mission (si [0,0,0] la position est aléatoire) (default: [0,0,0]).
 ### Exemples
 La fonction avec les paramètres optionnels par défaut donne ça :  
 `[nom_de_objet,"",true,true,false,"RHS_C130J",-1,[],[0,0,0],[0,0,0]] call GDC_fnc_halo;`  

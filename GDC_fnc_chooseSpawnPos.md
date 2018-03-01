@@ -24,12 +24,12 @@ A lancer depuis le init.sqf
 Seul le premier paramètre est obligatoire, tous les autres sont optionnels.
 ### Paramètres
 0. **STRING** - Nom du marqueur qui pourra être déplacé par les joueurs pendant le briefing. Ce marqueur définit ensuite la position de spawn des joueurs.
-1. _(optionnel)_ **ARRAY** - Entre crochets la liste des objets qui seront déplacés sur la position choisie au début de la mission. Si vous laissez la liste vide [], toutes les unités jouables sont déplacées.
-2. _(optionnel)_ **STRING** - Grade requis pour pouvoir déplacer le marqueur sur la carte du briefing (voir: https://community.bistudio.com/wiki/rank ).
-3. _(optionnel)_ **ARRAY** de STRING et/ou d'OBJECT - Zones blacklistées (le joueur ne peut pas mettre le marqueur dans ces zones). Peut être un nom de marqueur (entre "") ou un nom de trigger.
-4. (optionnel) **NUMBER** - 0 = seulement sur la terre, 1 = sur la terre et sur la mer, 2 = seulement sur la mer.
-5. _(optionnel)_ **NUMBER** - Distance max entre la position sélectionnée pour un objet déplacé et la position du marqueur (plus le chiffre est élevé plus les éléments déplacés sont dispersés).
-6. _(optionnel)_ **NUMBER** - Distance min entre la position sélectionnée pour un objet déplacé et les objets du terrain à proximité (permet de sécuriser les éléments déplacés afin qu'il ne soient pas dans des objets).
+1. _(optionnel)_ **ARRAY** - Entre crochets la liste des objets qui seront déplacés sur la position choisie au début de la mission. Si vous laissez la liste vide [], toutes les unités jouables sont déplacées. (default: [])
+2. _(optionnel)_ **STRING** - Grade requis pour pouvoir déplacer le marqueur sur la carte du briefing (voir: https://community.bistudio.com/wiki/rank ). (default: "SERGEANT")
+3. _(optionnel)_ **ARRAY** de STRING et/ou d'OBJECT - Zones blacklistées (le joueur ne peut pas mettre le marqueur dans ces zones). Peut être un nom de marqueur (entre "") ou un nom de trigger. (default: [])
+4. (optionnel) **NUMBER** - 0 = seulement sur la terre, 1 = sur la terre et sur la mer, 2 = seulement sur la mer. (default: 1)
+5. _(optionnel)_ **NUMBER** - Distance max entre la position sélectionnée pour un objet déplacé et la position du marqueur (plus le chiffre est élevé plus les éléments déplacés sont dispersés). (default: 30)
+6. _(optionnel)_ **NUMBER** - Distance min entre la position sélectionnée pour un objet déplacé et les objets du terrain à proximité (permet de sécuriser les éléments déplacés afin qu'il ne soient pas dans des objets). (default: 4)
 ### Exemples
 La fonction avec les paramètres optionnels par défaut donne ça :  
 `["mk_spawn",[],"SERGEANT",[],1,30,4] call GDC_fnc_chooseSpawnPos;`  

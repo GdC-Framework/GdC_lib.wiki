@@ -86,3 +86,7 @@ Actuellement tous les avions ci-dessous sont certifiés compatibles avec le scri
 		"LIB_C47_RAF_snafu"
 		"LIB_C47_RAF"
 		"LIB_Li2"
+### Notes
+Si le choix de la position de la DZ est laissé aux joueurs, ils peuvent aussi définir l'axe d'approche de l'avion en définissant son point de spawn au moyen d'un marqueur nommé "AVION" et placé dans le canal global de la map.
+
+Un onglet contenant les instructions pour le saut est automatiquement ajouté dans le briefing des joueurs.

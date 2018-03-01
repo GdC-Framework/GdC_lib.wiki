@@ -9,7 +9,7 @@ Pour chaque fonction vous trouverez :
 
 ## Utiliser une fonction
 Les fonctions peuvent être exécutées grâce aux commandes [call](https://community.bistudio.com/wiki/call) ou [spawn](https://community.bistudio.com/wiki/spawn).  
-Exemple : `[nom_de_objet] call GDC_fnc_halo;`  
+Exemple : `[] call GDC_fnc_halo;`  
 Les fonctions peuvent être exécutées à différents endroit et de différentes façons ,consultez la documentation de chaque fonction pour savoir de quelle manière il est préférable de les utiliser.
 
 L'effet de certaines fonctions peut être modifié au moyen de paramètres définis entre crochets [] avant l'appel de la fonction. Chaque paramètre est séparé par une virgule.  

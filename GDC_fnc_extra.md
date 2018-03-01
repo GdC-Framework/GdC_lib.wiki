@@ -4,6 +4,9 @@ L'hélico peut être appelé par n'importe quel joueur à condition qu'il dispos
 
 Une vidéo de démonstration :  
 https://youtu.be/Hbt4jVeN0nY
+
+La fonction nécessite ACE3 et ACRE2 pour fonctionner.
+
 # Function Header
 	Author: Sparfell
 

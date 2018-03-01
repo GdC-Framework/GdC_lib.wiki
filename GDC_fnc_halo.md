@@ -6,6 +6,9 @@ Selon le réglage choisi, les joueurs peuvent aussi choisir eux-même la DZ (Dro
 
 Une vidéo de démonstration de saut LALO :  
 https://youtu.be/Clqt0YxiI4k
+
+La fonction nécessite ACE3 pour fonctionner.
+
 # Function Header
 	Author: Sparfell
 

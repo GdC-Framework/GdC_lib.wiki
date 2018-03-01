@@ -4,7 +4,7 @@ L'hélico peut être contacté par n'importe quel joueur à condition qu'il disp
 Si une nouvelle LZ est attribuée alors que l'hélico est encore en vol, celui-ci modifie sa route et va se poser sur la nouvelle LZ.  
 Les joueurs peuvent aussi donner des ordres à l'hélicoptère lorsqu'ils sont à son bord et ce sans avoir besoin de la bonne radio ACRE.
 
-La fonction nécessite ACE3 et ACRE2 pour fonctionner.
+**! La fonction nécessite ACE3 et ACRE2 pour fonctionner !**
 
 # Function Header
 	Author: Sparfell

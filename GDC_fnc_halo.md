@@ -45,7 +45,7 @@ A lancer depuis le init.sqf
 La fonction avec les paramètres optionnels par défaut donne ça :  
 `[nom_de_objet,"",true,true,false,"RHS_C130J",-1,[],[0,0,0],[0,0,0]] call GDC_fnc_halo;`  
 Ce qui revient donc à écrire ça :  
-`[nom_de_objet] GDC_fnc_halo;`  
+`[nom_de_objet] call GDC_fnc_halo;`  
 Dans ce cas, le saut est HALO avec GPS à 8000m, les joueurs peuvent choisir la DZ et l'éjection est automatique.  
 
 Dans le cas ci-dessous, on fait un saut LALO sans GPS à 300m et la position de spawn et la position de la DZ sont définie à l'avance par le créateur de la mission.  

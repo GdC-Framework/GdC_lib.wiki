@@ -17,6 +17,17 @@ Exemple : `[paramètre1,paramètre2,paramètre3] call GDC_fnc_extra;`
 
 Le nombre et le type des paramètres dépendent de la fonction utilisée, consultez la documentation de chaque fonction pour connaître ses paramètres.
 
+Certains paramètres peuvent être optionnels, dans ce cas, il n'est utile de les renseigner que si vous ne souhaitez pas utiliser la valeur définie par défaut. Les paramètres obligatoires sont toujours les premiers et les paramètres optionnels sont toujours les derniers
+Attention, si les paramètres 2 et 3 sont optionnels et que vous souhaitez modifier uniquement le paramètre 3, vous devez tout de même renseigner le paramètre 2 afin que l'ordre des paramètres entre les crochets soit conservé.  
+Exemple :  
+Si tous les paramètres sont optionnels et que je ne souhaite pas utiliser la valeur par défaut du paramètre 3, j'écris :  
+`[paramètre1,paramètre2,paramètre3] call GDC_fnc_extra;`  
+Idem mais cette fois je ne veux modifier que le paramètre 2 :  
+`[paramètre1,paramètre2] call GDC_fnc_extra;`  
+Idem mais cette fois je souhaite utiliser les valeurs par défaut pour tous les paramètres :  
+`[] call GDC_fnc_extra;`  
+(A ce sujet voyez aussi les exemples dans les rubriques dédiées à chaque fonction)
+
 Dans arma, les paramètres peuvent être de différents types :  
 https://community.bistudio.com/wiki/Data_Types  
 https://community.bistudio.com/wiki/typeName  

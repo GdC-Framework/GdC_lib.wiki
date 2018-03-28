@@ -1,6 +1,3 @@
-***
-**ATTENTION : LA FONCTION N'EST PAS ENCORE DISPONIBLE DANS LA VERSION ACTUELLE DE GDC_LIB**
-***
 # Présentation
 **GDC_fnc_chooseIAHelicoInsert** est une fonction qui permet de proposer aux joueurs une insertion héliportée pilotée par l'IA tout en leur permettant de choisir la position de la LZ (Landing Zone).  
 Pendant le briefing, les joueurs peuvent déplacer un marqueur au moyen du bouton gauche souris (comme dans les missions cache cash) et au lancement de la mission, tous les joueurs sont automatiquement déplacés dans un hélicoptère qui se dirige vers la LZ désignée par le marqueur.  

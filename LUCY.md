@@ -16,7 +16,7 @@ Chaque fonction est fournie avec une multitude de paramètres afin de coller au 
 
 La librairie embarque aussi des fonctions qui ne seront pas documentées ici et qui sont utilisées dans la mécanique interne du système. Pour plus de précisions, n'hésitez pas à contacter les développeurs.
 
-# Les base de LUCY
+# Les bases de LUCY
 Afin d'utiliser Lucy, vous devez tout d'abord l'initialiser. Pour se faire, appelez la fonction **GDC_fnc_lucyInit** dans votre script init.sqf. La fonction peut prendre en paramètre des configurations spécifiques pour modifier le comportement des autres fonctions.
 
 init.sqf : `[] call GDC_fnc_lucyInit;`

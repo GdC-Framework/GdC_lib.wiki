@@ -24,7 +24,7 @@ init.sqf : `[] call GDC_fnc_lucyInit;`
 La deuxième fonction que vous allez utiliser est la fonction magique qui vous permettra d'exécuter du code sur le HC sans vous poser de question, depuis un script (init.sqf au hasard), depuis un trigger, depuis où vous voudrez : **GDC_fnc_lucyExecVMHC**. Elle permet d'exécuter un script sqf uniquement sur le HC. Le système est prévu pour que lorsque vous êtes dans l'éditeur, les scripts soient exécutés en local. Cela permet de se passer de HC pendant l'édition afin de faire des tests sur le mode Solo. Elle est pas belle la vie ?
 Utilisation : 
 
-`["mon_super_script.sqf"] call GDC_fnc_lucyExecVMHC`;
+`["mon_super_script.sqf"] call GDC_fnc_lucyExecVMHC;`
 
 # Utilisation de LUCY
 C'est un peu comme dans l'éditeur. On va faire spawn des IA, puis leur donner des ordres de mouvements. Sauf que sur l'éditeur, on va poser des marqueurs qui vont nous servir de points de références pour déterminer des positions où l'on souhaite qu'il se passe de choses (position de spawn ou de waypoint). J'espère que vous aimez les marqueurs, parce que vous allez potentiellement en mettre beaucoup !

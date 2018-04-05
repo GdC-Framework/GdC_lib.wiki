@@ -8,7 +8,7 @@
 * réutilisation de scripts d'une mission à l'autre (car oui, quand on scripte, on est fainéant !)
 
 *Inconvénients* : 
-* ennemis non visibles directement sur Eden (vu qu'ils vont spawn en direct pendant la mission, vous devrez lancer la mission pour les voir)
+* ennemis non visibles directement sur Eden (vu qu'ils vont spawn en direct pendant la mission, vous devrez lancer la mission pour les voir), ainsi que leurs waypoints (qui seront représentés par des marqueurs généralement)
 * nécessite de faire pas mal de scripts et de comprendre comment ça fonctionne
 * complexité de certaines fonctions (oui **GDC_fnc_lucySpawnVehicleReinforcement**, c'est toi qu'on regarde)
 
@@ -27,7 +27,21 @@ Utilisation :
 `["mon_super_script.sqf"] call GDC_fnc_lucyExecVMHC`;
 
 # Utilisation de LUCY
-In progress...
+C'est un peu comme dans l'éditeur. On va faire spawn des IA, puis leur donner des ordres de mouvements. Sauf que sur l'éditeur, on va poser des marqueurs qui vont nous servir de points de références pour déterminer des positions où l'on souhaite qu'il se passe de choses (position de spawn ou de waypoint). J'espère que vous aimez les marqueurs, parce que vous allez potentiellement en mettre beaucoup !
+
+Vous avez des fonctions de spawn : 
+* GDC_fnc_lucySpawnGroupInf : pour faire spawn un groupe d'infanterie
+* GDC_fnc_lucySpawnGroupVehicle : pour faire spawn un groupe avec des véhicules
+
+Et des fonctions d'ordres de mouvement : 
+* GDC_fnc_lucyAddWaypoint : crée un waypoint pour un groupe
+* GDC_fnc_lucyAddWaypointListMoveCycle : crée un chemin de waypoints cyclique (qui boucle) pour un groupe à partir d'une liste de marqueurs
+* GDC_fnc_lucyGroupRandomPatrol : déplace un groupe sur des waypoints définis (représentés par une liste de marqueurs) de façon aléatoire
+* GDC_fnc_lucyGroupRandomPatrolInArea : déplace un groupe de manière aléatoire dans une zone définie par un marqueur de zone
+
+Il y a aussi des fonctions de spawn plus spécifiques : 
+* GDC_fnc_lucySpawnStaticInf : pour faire spawn une unité "statique" seule qui ne doit pas bouger, comme un soldat dans un bunker, dans un mirador, dans un bâtiment... Attention, chaque unité a son propre groupe, 
+* GDC_fnc_lucySpawnVehicleReinforcement : pour faire spawn un groupe de renfort véhiculé qui viendra débarquer des troupes à un endroit spécifique. Cette fonction fait déjà bouger les unités, il n'est pas nécessaire de rajouter des ordres de mouvements (mais vous pouvez le faire pour les troupes qui seront débarquées si vous le souhaitez). 
 
 # Documentation des fonctions
 In progress...

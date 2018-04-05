@@ -26,5 +26,8 @@ Utilisation :
 
 `["mon_super_script.sqf"] call GDC_fnc_lucyExecVMHC`;
 
-# Fonctions de spawn
+# Utilisation de LUCY
+In progress...
+
+# Documentation des fonctions
 In progress...

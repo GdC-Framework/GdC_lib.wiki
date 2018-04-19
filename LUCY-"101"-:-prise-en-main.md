@@ -47,7 +47,7 @@ Au bout d'une minute, un véhicule blindé arrive et fonce droit sur vous. Très
 1. Créer un marqueur _marker_2_ à l'endroit ou vous, joueur, spawnez. C'est sur ce marqueur que les renforts vont se ruer.
 2. Créer un second déclencheur qui spawnera les renforts au bout d'une minute. Paramétrez les attributs comme suit :
    * Entrez la condition du type "le joueur est vivant" : _déclencheur:Expression>Condition: `alive joueur1;`_
-   * Entrez dans _déclencheur:Expression>Quand Activation:_`[] spawn {veh_group = [getMarkerPos "marker_1", EAST,["rhs_btr80_msv"],["rhs_msv_armoredcrew"],[["rhs_msv_armoredcrew"]],[["rhs_msv_rifleman", "rhs_msv_rifleman"]],true,0,15.0,["NONE", 0, 0]] call GDC_fnc_lucySpawnGroupVehicle;[veh_group select 0, getMarkerPos "marker_2", 10, "SAD", "NORMAL", "AWARE", "RED", "RANDOM"] call GDC_fnc_lucyAddWaypoint;};`
+   * Entrez dans _déclencheur:Expression>Quand Activation:_`[] spawn {veh_group = [getMarkerPos "marker_1", EAST,["O_MRAP_02_gmg_F"],["O_crew_F"],[["O_crew_F"]],[["O_Soldier_F", "O_Soldier_F"]],true,0,15.0,["NONE", 0, 0]] call GDC_fnc_lucySpawnGroupVehicle;[veh_group select 0, getMarkerPos "marker_2", 10, "SAD", "NORMAL", "AWARE", "RED", "RANDOM"] call GDC_fnc_lucyAddWaypoint;};`
    * Enfin , pensez à régler le délai à 60 secondes en entrant _60_ dans les trois zones sous _déclencheur:Chrono:_
 
 Là encore, comme précédemment, les explications du script sont assez simples :

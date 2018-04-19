@@ -2,7 +2,7 @@
 Pour tirer profit de ce tutoriel, vous devez avoir envie de créer des missions Arma 3 et de comprendre la logique générale des scripts Arma. A part une connaissance minimale de l'éditeur Eden de Arma 3, aucune connaissance technique n'est requise.
 
 # 1. Télécharger
-Pour le moment, vous pouvez télécharger la librairie via github.
+Pour le moment, vous pouvez télécharger la librairie via github à https://github.com/GdC-Framework/GdC_lib.
 
 # 2. Installer
 Pour utiliser Lucy dans une mission, il faut copier le dossier _gdc_lucy_ dans le répertoire de votre mission. Ceci peut évoluer à l'avenir.

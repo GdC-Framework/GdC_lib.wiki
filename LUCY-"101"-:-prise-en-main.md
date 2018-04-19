@@ -56,7 +56,7 @@ Là encore, comme précédemment, les explications du script sont assez simples 
 Enfantin, non ?
 
 # 5. La cerise sur le gâteau
-Lorsqu'un Headless Client est disponible, Lucy peut l'utiliser. Un Headless Client (HC) est un client autonome qui prend en charge l'exécution des scripts et permet d'optimiser les performances en multijoueurs. Pour tirer profit du HC, il faut appeler un fichier de script contenant les appels aux fonctions Lucy par la commande `GDC_fnc_lucyExecVMHC`. Par exemple, en reprenant les fonctions précédentes, créer un fichier _lucy101.sqf_ et le placer dans le même répertoire que le script _mission.sqf_. Il suffit alors d'appeler la fonction `["lucy101.sqf"] call GDC_fnc_lucyExecVMHC;`, soit à partir de la console de débogage, soit dans le _init.sqf_. 
+Lorsqu'un Headless Client est disponible, Lucy peut l'utiliser. Un Headless Client (HC) est un client autonome qui prend en charge l'exécution des scripts et permet d'optimiser les performances en multijoueurs. Pour tirer profit du HC, il faut appeler un fichier de script contenant les appels aux fonctions Lucy par la commande `GDC_fnc_lucyExecVMHC` (plus d'explications là : https://github.com/GdC-Framework/GdC_lib/wiki/LUCY#pr%C3%A9sentation). Par exemple, en reprenant les fonctions précédentes, créer un fichier _lucy101.sqf_ et le placer dans le même répertoire que le script _mission.sqf_. Il suffit alors d'appeler la fonction `["lucy101.sqf"] call GDC_fnc_lucyExecVMHC;`, soit à partir de la console de débogage, soit dans le _init.sqf_. 
 Un exemple complet est disponible dans la mission _TestLucyGDCLIB.Altis_.
 
 # 6. Conclusion

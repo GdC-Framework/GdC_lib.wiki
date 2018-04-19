@@ -57,9 +57,11 @@ Là encore, comme précédemment, les explications du script sont assez simples 
 Enfantin, non ?
 
 # 3. Lucy pour de vrai
+Comme cela a été signalé au début de ce tutoriel, **les exemples donnés ne peuvent pas être utilisés en multijoueurs**. Notamment, l'appel `[] spawn {[getMarkerPos "marker_1", EAST, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;};` sera exécuté autant de fois qu'il y a de clients connectés et donc spawnera autant de groupes que de clients !
+
 Lucy révèle sa puissance lorsqu'un Headless Client (HC) est disponible (un Headless Client est un client autonome qui prend en charge l'exécution des scripts et permet d'optimiser les performances en multijoueurs). Pour tirer profit du HC, il faut appeler un fichier de script contenant les appels aux fonctions Lucy par la commande `GDC_fnc_lucyExecVMHC` (lire [la page de présentation de Lucy](https://github.com/GdC-Framework/GdC_lib/wiki/LUCY#pr%C3%A9sentation) pour plus de détails). Par exemple, en reprenant les fonctions précédentes, créer un fichier _lucy101.sqf_ et le placer dans le même répertoire que le script _mission.sqf_. Il suffit alors d'appeler la fonction `["lucy101.sqf"] call GDC_fnc_lucyExecVMHC;`, soit à partir de la console de débogage, soit dans le _init.sqf_. 
 Un exemple complet est disponible dans la mission _TestLucyGDCLIB.Altis_.
-Comme cela a été signalé au début de ce tutoriel, les exemples donnés ne peuvent pas être utilisés en multijoueurs Notamment, l'appel `[] spawn {[getMarkerPos "marker_1", EAST, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;};` sera exécuté autant de fois qu'il y a de clients connectés et donc spawnera autant de groupes que de clients !
+
 
 # 4. Conclusion
 Les fonctions de Lucy offrent de nombreuses possibilités, bien au-delà de cet exemple très simple. Le tout, sans s'encombrer de tonnes de scripts complexes et délicats à maintenir. Lucy est orientée vers la réutilisabilité et la simplicité. Merci à Mystery pour ce remarquable travail !

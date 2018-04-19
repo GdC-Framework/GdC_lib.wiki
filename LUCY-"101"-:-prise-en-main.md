@@ -2,6 +2,7 @@
 Pour tirer profit de ce tutoriel, vous devez avoir envie de créer des missions Arma 3 et de comprendre la logique générale des scripts Arma. A part une connaissance minimale de l'éditeur Eden de Arma 3, aucune connaissance technique n'est requise.
 
 # 1. Premiers pas
+_**Le présent tutoriel vise la simplicité pour favoriser la compréhension générale de Lucy. Il n'est pas applicable tel quel dans un contexte multijoueurs.**_
 ## Faire spawner un groupe d'IA en jeu avec la console de débogage
 Dans l'exemple qui suit, nous allons construire une mission simplissime, la lancer et faire spawner un binôme d'IA hostiles en passant une commande dans la fenêtre de débogage.
 1. Lancer l'éditeur Eden et créer une nouvelle mission. Pour cet exemple, il faut a minima :
@@ -21,7 +22,7 @@ Comme d'habitude dans Arma, la syntaxe de la commande est assez illisible pour l
    * avec la condition du type "le joueur est vivant" : _déclencheur:Expression>Condition: `alive joueur1;`_
    * avec, lorsque la condition est remplie, l'action de spawn des unités hostiles : _déclencheur:Expression>Quand Activation:_ `[] spawn {[getMarkerPos "marker_1", EAST, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;};`
 ## Quelques explications
-LUCY contient des fonctions permettant de spawner divers groupes ou unités (comme par exemple `GDC_fnc_lucySpawnGroupInf`) et/ou de gérer leurs déplacements (comme par exemple `GDC_fnc_lucySpawnGroupInf`). La documentation complète se trouve sur [ce même wiki](https://github.com/GdC-Framework/GdC_lib/wiki/LUCY). On peut appeler directement ces fonctions par la fenêtre de débogage (très utile pour les tests), par un déclencheur (trigger) ou encore le scripter dans un fichier dédié qui sera appelé par l'_init.sqf_.
+LUCY contient des fonctions permettant de spawner divers groupes ou unités (comme par exemple `GDC_fnc_lucySpawnGroupInf`) et/ou de gérer leurs déplacements (comme par exemple `GDC_fnc_lucyAddWaypoint`). La documentation complète se trouve sur [ce même wiki](https://github.com/GdC-Framework/GdC_lib/wiki/LUCY). On peut appeler directement ces fonctions par la fenêtre de débogage (très utile pour les tests), par un déclencheur (trigger) ou encore le scripter dans un fichier dédié qui sera appelé par l'_init.sqf_.
 
 # 2. Un truc plus amusant
 Bon, tout ce que nous venons de faire est très facilement réalisable dans Eden et avec des scripts assez simples. Maintenant, commençons à exploiter la vraie valeur ajoutée de Lucy. Voici le topo : des unités patrouillent autour d'un point (notre fameux _marker_1_). Comme vous êtes un as de la gâchette, vous arriverez à les traiter sans prendre une balle. Mais voilà, la patrouille attaquée appelle des renforts... Et là, c'est une autre histoire !

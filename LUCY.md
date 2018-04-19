@@ -28,6 +28,7 @@ Utilisation :
 
 # Utilisation de LUCY
 C'est un peu comme dans l'éditeur. On va faire spawn des IA, puis leur donner des ordres de mouvements. Sauf que sur l'éditeur, on va poser des marqueurs qui vont nous servir de points de références pour déterminer des positions où l'on souhaite qu'il se passe de choses (position de spawn ou de waypoint). J'espère que vous aimez les marqueurs, parce que vous allez potentiellement en mettre beaucoup !
+
 **Note : vous ne pouvez pas appeler les fonctions de spawn et de déplacement de Lucy par `call` car la bibliothèque utilise le scheduler du moteur de jeu (cf. https://community.bistudio.com/wiki/Scheduler). Il faut donc les appeler par la fonction `[] spawn{}` (cf. https://community.bistudio.com/wiki/spawn).** 
 
 Vous avez des fonctions de spawn : 

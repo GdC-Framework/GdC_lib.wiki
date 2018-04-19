@@ -1,13 +1,7 @@
 # A qui s'adresse ce tutoriel ?
 Pour tirer profit de ce tutoriel, vous devez avoir envie de créer des missions Arma 3 et de comprendre la logique générale des scripts Arma. A part une connaissance minimale de l'éditeur Eden de Arma 3, aucune connaissance technique n'est requise.
 
-# 1. Télécharger
-Pour le moment, vous pouvez télécharger la librairie via [la page github de GDC-Framework](https://github.com/GdC-Framework/GdC_lib).
-
-# 2. Installer
-Pour utiliser Lucy dans une mission, il faut copier le dossier _gdc_lucy_ dans le répertoire de votre mission. Ceci peut évoluer à l'avenir.
-
-# 3. Premiers pas
+# 1. Premiers pas
 ## Faire spawner un groupe d'IA en jeu avec la console de débogage
 Dans l'exemple qui suit, nous allons construire une mission simplissime, la lancer et faire spawner un binôme d'IA hostiles en passant une commande dans la fenêtre de débogage.
 1. Lancer l'éditeur Eden et créer une nouvelle mission. Pour cet exemple, il faut a minima :
@@ -29,7 +23,7 @@ Comme d'habitude dans Arma, la syntaxe de la commande est assez illisible pour l
 ## Quelques explications
 LUCY contient des fonctions permettant de spawner divers groupes ou unités (comme par exemple `GDC_fnc_lucySpawnGroupInf`) et/ou de gérer leurs déplacements (comme par exemple `GDC_fnc_lucySpawnGroupInf`). La documentation complète se trouve sur [ce même wiki](https://github.com/GdC-Framework/GdC_lib/wiki/LUCY). On peut appeler directement ces fonctions par la fenêtre de débogage (très utile pour les tests), par un déclencheur (trigger) ou encore le scripter dans un fichier dédié qui sera appelé par l'_init.sqf_.
 
-# 4. Un truc plus amusant
+# 2. Un truc plus amusant
 Bon, tout ce que nous venons de faire est très facilement réalisable dans Eden et avec des scripts assez simples. Maintenant, commençons à exploiter la vraie valeur ajoutée de Lucy. Voici le topo : des unités patrouillent autour d'un point (notre fameux _marker_1_). Comme vous êtes un as de la gâchette, vous arriverez à les traiter sans prendre une balle. Mais voilà, la patrouille attaquée appelle des renforts... Et là, c'est une autre histoire !
 
 ## Mise en place
@@ -59,9 +53,9 @@ Là encore, comme précédemment, les explications du script sont assez simples 
 * Ensuite,`[veh_group select 0 ... ] call GDC_fnc_lucyAddWaypoint;` envoie le véhicule sur le marqueur _marker_2_.
 Enfantin, non ?
 
-# 5. La cerise sur le gâteau
+# 3. La cerise sur le gâteau
 Lorsqu'un Headless Client est disponible, Lucy peut l'utiliser. Un Headless Client (HC) est un client autonome qui prend en charge l'exécution des scripts et permet d'optimiser les performances en multijoueurs. Pour tirer profit du HC, il faut appeler un fichier de script contenant les appels aux fonctions Lucy par la commande `GDC_fnc_lucyExecVMHC` (lire [la page de présentation de Lucy](https://github.com/GdC-Framework/GdC_lib/wiki/LUCY#pr%C3%A9sentation) pour plus de détails). Par exemple, en reprenant les fonctions précédentes, créer un fichier _lucy101.sqf_ et le placer dans le même répertoire que le script _mission.sqf_. Il suffit alors d'appeler la fonction `["lucy101.sqf"] call GDC_fnc_lucyExecVMHC;`, soit à partir de la console de débogage, soit dans le _init.sqf_. 
 Un exemple complet est disponible dans la mission _TestLucyGDCLIB.Altis_.
 
-# 6. Conclusion
+# 4. Conclusion
 Les fonctions de Lucy offrent de nombreuses possibilités, bien au-delà de cet exemple très simple. Le tout, sans s'encombrer de tonnes de scripts complexes et délicats à maintenir. Lucy est orientée vers la réutilisabilité et la simplicité. Merci à Mystery pour ce remarquable travail !

@@ -1,14 +1,14 @@
-# GDC_Lib LUCY "101"
-## A qui s'adresse ce document ?
-Pour tirer profit de ce document, vous devez avoir envie de créer des missions Arma 3 et de comprendre la logique générale des scripts Arma. A part une connaissance minimale de l'éditeur Eden de Arma 3, aucune connaissance technique n'est requise.
-## 1. Télécharger
-...
+# A qui s'adresse ce tutoriel ?
+Pour tirer profit de ce tutoriel, vous devez avoir envie de créer des missions Arma 3 et de comprendre la logique générale des scripts Arma. A part une connaissance minimale de l'éditeur Eden de Arma 3, aucune connaissance technique n'est requise.
 
-## 2. Installer
-Dans le répertoire de votre mission, copier le dossier ....
+# 1. Télécharger
+Pour le moment, vous pouvez télécharger la librairie via github.
 
-## 3. Premiers pas
-### Faire spawner un groupe d'IA en jeu avec la console de débogage
+# 2. Installer
+Pour utiliser Lucy dans une mission, il faut copier le dossier _gdc_lucy_ dans le répertoire de votre mission. Ceci peut évoluer à l'avenir.
+
+# 3. Premiers pas
+## Faire spawner un groupe d'IA en jeu avec la console de débogage
 Dans l'exemple qui suit, nous allons construire une mission simplissime, la lancer et faire spawner un binôme d'IA hostiles en passant une commande dans la fenêtre de débogage.
 1. Lancer l'éditeur Eden et créer une nouvelle mission. Pour cet exemple, il faut a minima :
 * une unité joueur BLUEFOR
@@ -18,19 +18,19 @@ Dans l'exemple qui suit, nous allons construire une mission simplissime, la lanc
 4. Lancer le scénario
 5. Une fois le jeu lancé, ouvrir la console de débogage (touche Echap)
 6. Dans la console, coller le code `[] spawn {[getMarkerPos "marker_1", EAST, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;};`, puis cliquer sur ExecLocal. Les unités hostiles devraient apparaître sur la position de _marker_1_.
-Comme d'habitude dans Arma, la syntaxe de la commande est affreusement illisible pour le néophyte (voire pour les autres). Pas de panique, Mystery a prévu de nous simplifier la vie, nous verrons cela dans les prochaines étapes.
-### Faire spawner un groupe d'IA grâce à un déclencheur (trigger)
+Comme d'habitude dans Arma, la syntaxe de la commande est assez illisible pour le néophyte (voire pour les autres). Pas de panique, Mystery a prévu de nous simplifier la vie, nous verrons cela dans les prochaines étapes.
+## Faire spawner un groupe d'IA grâce à un déclencheur (trigger)
 1. Nommons donc l'unité joueur _joueur1_, en entrant dans les attributs de l'unité joueur : _Objet:init>Nom de la variable: `joueur1`_
 2. Dans la mission précédemment créée, ajoutons un déclencheur :
 * avec la condition du type "le joueur est vivant" : _déclencheur:Expression>Condition: `alive joueur1;`_
 * avec, lorsque la condition est remplie, l'action de spawn des unités hostiles : _déclencheur:Expression>Quand Activation:_ `[] spawn {[getMarkerPos "marker_1", EAST, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;};`
-### Quelques explications
-LUCY contient des fonctions permettant de spawner diverses sortes de groupes ou d'unités (comme par exemple `GDC_fnc_lucySpawnGroupInf`) et/ou de gérer leurs déplacements (comme par exemple `GDC_fnc_lucySpawnGroupInf`). La documentation complète se trouve ->.... On peut appeler directement ces fonctions par la fenêtre de débogage (très utile pour les tests), par un déclencheur (trigger) ou encore le scripter dans un fichier dédié qui sera appelé par l'init.sqf.
+## Quelques explications
+LUCY contient des fonctions permettant de spawner diverses sortes de groupes ou d'unités (comme par exemple `GDC_fnc_lucySpawnGroupInf`) et/ou de gérer leurs déplacements (comme par exemple `GDC_fnc_lucySpawnGroupInf`). La documentation complète se trouve sur ce même wiki à https://github.com/GdC-Framework/GdC_lib/wiki/LUCY. On peut appeler directement ces fonctions par la fenêtre de débogage (très utile pour les tests), par un déclencheur (trigger) ou encore le scripter dans un fichier dédié qui sera appelé par l'init.sqf.
 
-## 4. Un truc plus amusant
+# 4. Un truc plus amusant
 Bon, tout ce que nous venons de faire est très facilement réalisable dans Eden et avec des scripts assez simples. Maintenant, commençons à exploiter la vraie valeur ajoutée de Lucy. Voici le topo : des unités patrouillent autour d'un point (notre fameux _marker_1_). Comme vous êtes un as de la gâchette, vous arriverez à les traiter sans prendre une balle. Mais voilà, la patrouille attaquée appelle des renforts... Et là, c'est une autre histoire !
 
-### Mise en place
+## Mise en place
 Repartons de notre mission simplissime. Pour commencer, nous allons simplement faire spawner un groupe de deux éléments hostiles en patrouille autour de _marker_1_.
 1. Créer la zone de patrouille autour de _marker_1_ : dans Eden, insérez une élipse autour de _marker_1_ et nommez-là _marker_patrouille_.
 2. Dans le déclencheur précédemment créé, remplacez le code présent dans _déclencheur:Expression>Quand Activation_ par :
@@ -38,11 +38,11 @@ Repartons de notre mission simplissime. Pour commencer, nous allons simplement f
             patrouille = [getMarkerPos "marker_1", EAST, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;
             [patrouille, 'marker_patrouille'] call GDC_fnc_lucyGroupRandomPatrol;
 		};`
-Mais bon sang, qu'est-ce que ça veut bien dire ?
-* Ne nous occupons pas du premier appel `[]spawn {...};`.
+Mais bon sang, qu'est-ce que tout ça veut bien dire ?
+* Ne nous occupons pas pour le moment du premier appel `[]spawn {...};`.
 * Vient ensuite `[getMarkerPos "marker_1", EAST, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;`  Comme vu précédemment cette fonction fait spawner des unités sur un marqueur donné.
 * Ensuite on trouve `[patrouille, 'marker_patrouille'] call GDC_fnc_lucyGroupRandomPatrol;` qui fait patrouiller le groupe spawné par la commande précédente par des points de passage aléatoires dans la zone définie par le marqueur _marker_patrouille_.
-### Les renforts !
+## Les renforts !
 Au bout d'une minute, un véhicule blindé arrive et fonce droit sur vous. Très simple à faire avec Lucy. Voyons comment :
 3. Créer un marqueur _marker_2_ à l'endroit ou vous, joueur, spawnez. C'est sur ce marqueur que les renforts vont se ruer.
 4. Créer un second déclencheur qui spawnera les renforts au bout d'une minute. Paramétrez les attributs comme suit :
@@ -55,9 +55,9 @@ Là encore, comme précédemment, les explications du script sont assez simples 
 * Ensuite,`[veh_group select 0 ... ] call GDC_fnc_lucyAddWaypoint;` envoie le véhicule sur le marqueur _marker_2_.
 Enfantin, non ?
 
-## 5. La cerise sur le gâteau
-Lorsqu'un Headless Client est disponible, Lucy peut l'utiliser. Un Headless Client (HC) est un client autonome qui prend en charge l'exécution des scripts et permet d'optimer les performances en multijoueurs. Pour tirer profit du HC, il faut appeler un fichier de script contenant les appels aux fonctions Lucy par la commande `fn_lucyExecVMHC`. Par exemple, en reprenant les fonctions précédentes, créer un fichier _lucy101.sqf_ et le placer dans le même répertoire que le script _mission.sqf_. Il suffit alors d'appeler la fonction `["lucy101.sqf"] call GDC_fnc_lucyExecVMHC;`, soit à partir de la console de débogage, soit dans le _init.sqf_. 
+# 5. La cerise sur le gâteau
+Lorsqu'un Headless Client est disponible, Lucy peut l'utiliser. Un Headless Client (HC) est un client autonome qui prend en charge l'exécution des scripts et permet d'optimiser les performances en multijoueurs. Pour tirer profit du HC, il faut appeler un fichier de script contenant les appels aux fonctions Lucy par la commande `GDC_fnc_lucyExecVMHC`. Par exemple, en reprenant les fonctions précédentes, créer un fichier _lucy101.sqf_ et le placer dans le même répertoire que le script _mission.sqf_. Il suffit alors d'appeler la fonction `["lucy101.sqf"] call GDC_fnc_lucyExecVMHC;`, soit à partir de la console de débogage, soit dans le _init.sqf_. 
 Un exemple complet est disponible dans la mission _TestLucyGDCLIB.Altis_.
 
-## 6. Conclusion
+# 6. Conclusion
 Les fonctions de Lucy offrent de nombreuses possibilités, bien au-delà de cet exemple très simple. Le tout, sans s'encombrer de tonnes de scripts complexes et délicats à maintenir. Lucy est orientée vers la réutilisabilité et la simplicité. Merci à Mystery pour ce remarquable travail !

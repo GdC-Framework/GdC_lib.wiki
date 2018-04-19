@@ -1,5 +1,6 @@
 # A qui s'adresse ce tutoriel ?
 Pour tirer profit de ce tutoriel, vous devez avoir envie de créer des missions Arma 3 et de comprendre la logique générale des scripts Arma. A part une connaissance minimale de l'éditeur Eden de Arma 3, aucune connaissance technique n'est requise.
+A noter cependant que pour vous attaquer _réellement- à la création de missions en multijoueurs, des connaissances supplémentaires sont requises.
 
 # 1. Premiers pas
 _**Le présent tutoriel vise la simplicité pour favoriser la compréhension générale de Lucy. Il n'est pas applicable tel quel dans un contexte multijoueurs.**_
@@ -54,9 +55,10 @@ Là encore, comme précédemment, les explications du script sont assez simples 
 * Ensuite,`[veh_group select 0 ... ] call GDC_fnc_lucyAddWaypoint;` envoie le véhicule sur le marqueur _marker_2_.
 Enfantin, non ?
 
-# 3. La cerise sur le gâteau
-Lorsqu'un Headless Client est disponible, Lucy peut l'utiliser. Un Headless Client (HC) est un client autonome qui prend en charge l'exécution des scripts et permet d'optimiser les performances en multijoueurs. Pour tirer profit du HC, il faut appeler un fichier de script contenant les appels aux fonctions Lucy par la commande `GDC_fnc_lucyExecVMHC` (lire [la page de présentation de Lucy](https://github.com/GdC-Framework/GdC_lib/wiki/LUCY#pr%C3%A9sentation) pour plus de détails). Par exemple, en reprenant les fonctions précédentes, créer un fichier _lucy101.sqf_ et le placer dans le même répertoire que le script _mission.sqf_. Il suffit alors d'appeler la fonction `["lucy101.sqf"] call GDC_fnc_lucyExecVMHC;`, soit à partir de la console de débogage, soit dans le _init.sqf_. 
+# 3. Lucy pour de vrai
+Lucy révèle sa puissance lorsqu'un Headless Client (HC) est disponible (un Headless Client est un client autonome qui prend en charge l'exécution des scripts et permet d'optimiser les performances en multijoueurs). Pour tirer profit du HC, il faut appeler un fichier de script contenant les appels aux fonctions Lucy par la commande `GDC_fnc_lucyExecVMHC` (lire [la page de présentation de Lucy](https://github.com/GdC-Framework/GdC_lib/wiki/LUCY#pr%C3%A9sentation) pour plus de détails). Par exemple, en reprenant les fonctions précédentes, créer un fichier _lucy101.sqf_ et le placer dans le même répertoire que le script _mission.sqf_. Il suffit alors d'appeler la fonction `["lucy101.sqf"] call GDC_fnc_lucyExecVMHC;`, soit à partir de la console de débogage, soit dans le _init.sqf_. 
 Un exemple complet est disponible dans la mission _TestLucyGDCLIB.Altis_.
+Comme cela a été signalé au début de ce tutoriel, les exemples donnés ne peuvent pas être utilisés en multijoueurs Notamment, l'appel `[] spawn {[getMarkerPos "marker_1", EAST, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;};` sera exécuté autant de fois qu'il y a de clients connectés et donc spawnera autant de groupes que de clients !
 
 # 4. Conclusion
 Les fonctions de Lucy offrent de nombreuses possibilités, bien au-delà de cet exemple très simple. Le tout, sans s'encombrer de tonnes de scripts complexes et délicats à maintenir. Lucy est orientée vers la réutilisabilité et la simplicité. Merci à Mystery pour ce remarquable travail !

@@ -1,6 +1,7 @@
 # A qui s'adresse ce tutoriel ?
 Pour tirer profit de ce tutoriel, vous devez avoir envie de créer des missions Arma 3 et de comprendre la logique générale des scripts Arma. A part une connaissance minimale de l'éditeur Eden de Arma 3, aucune connaissance technique n'est requise.
-A noter cependant que pour vous attaquer _réellement- à la création de missions en multijoueurs, des connaissances supplémentaires sont requises.
+
+A noter cependant que pour vous attaquer _réellement_ à la création de missions en multijoueurs, des connaissances supplémentaires sont requises.
 
 # 1. Premiers pas
 _**Le présent tutoriel vise la simplicité pour favoriser la compréhension générale de Lucy. Il n'est pas applicable tel quel dans un contexte multijoueurs.**_

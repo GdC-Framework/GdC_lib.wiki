@@ -1,6 +1,6 @@
 ## GDC_fnc_lucyAddWaypoint
 
-Sécurise le lancement d'un script sur HC
+Ajouter un waypoint à un groupe
 
 Exemple
 ```cpp
@@ -18,11 +18,6 @@ veh_group = [
 
 _waypoint = [veh_group select 0, getMarkerPos "mkr_move", 10, "SAD", "NORMAL", "AWARE", "RED", "RANDOM"] call GDC_fnc_lucyAddWaypoint; 
 ```
-
-Paramètre | Type | Description | Valeur par défaut
----------- | ----------- | ------------------- | -------------
-`script` | String | Fichier ou commandes à exécuter | 
-
 
 ```cpp
 
@@ -49,6 +44,13 @@ Paramètre | Type | Description | Valeur par défaut
 
 ## GDC_fnc_lucyAddWaypointListMoveCycle
 
+
+```cpp
+_infantry = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;
+
+[_infantry, [getMarkerPos "mkr_1", getMarkerPos "mkr_2", getMarkerPos "mkr_3", getMarkerPos "mkr_4", getMarkerPos "mkr_5", getMarkerPos "mkr_6"], "FULL"] call GDC_fnc_lucyAddWaypointListMoveCycle;
+```
+
 ```cpp
 
 	Description:
@@ -71,8 +73,15 @@ Paramètre | Type | Description | Valeur par défaut
 ## GDC_fnc_lucyGroupRandomPatrol
 
 ```cpp
+inf_group1 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;
+[inf_group1, [getMarkerPos "mkr_1", getMarkerPos "mkr_2", getMarkerPos "mkr_3"], UNITS_BEHAVIOUR] call GDC_fnc_lucyGroupRandomPatrol; 
+
+inf_group2 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;
+[inf_group2, 'mkr_zone', UNITS_BEHAVIOUR] call GDC_fnc_lucyGroupRandomPatrol; 
+```
 
 
+```cpp
 	Description:
 	Create an infinite random patrol for a group with defined points or in an area.
 
@@ -88,7 +97,11 @@ Paramètre | Type | Description | Valeur par défaut
 ## GDC_fnc_lucyGroupRandomPatrolFixPoints
 
 ```cpp
+inf_group4 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;
+[inf_group4, 'mkr_big_zone', 5, UNITS_BEHAVIOUR] call GDC_fnc_lucyGroupRandomPatrolFixPoints; 
+```
 
+```cpp
 	Description:
 	Create an infinite patrol between random defined points for a group.
     Points are defined at the beginning of the mission.

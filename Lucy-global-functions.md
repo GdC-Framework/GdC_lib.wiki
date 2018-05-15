@@ -32,7 +32,7 @@ Paramètre | Type | Description | Valeur par défaut
 ---------- | ----------- | ------------------- | -------------
 `script` | String | Fichier ou commandes à exécuter | 
 
-## lucyConfigLoadoutIA
+## GDC_fnc_lucyConfigLoadoutIA
 
 Spécifie un script pour charger les loadouts des ia qui spawneront.
 Le fichier recevra `[unit]`, libre à vous de ne rien faire ou d'écraser selon l'unité qui a été spawn

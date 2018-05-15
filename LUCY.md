@@ -47,3 +47,24 @@ Il y a aussi des fonctions de spawn plus spécifiques :
 
 # Documentation des fonctions
 In progress...
+
+## GDC_fnc_lucyInit
+
+Initialise les fonctions de Lucy, les fonctions pourront provoquer des erreurs si celle-ci n'est pas appelé avant.
+
+Exemple
+```cpp
+[] call GDC_fnc_lucyInit;
+```
+
+Paramètre | Type | Description | Valeur par défaut
+---------- | ----------- | ------------------- | -------------
+`Délais` | Number | Délais entre chaque spawn d'unité | 1.0
+`Spawn static marqueur` | String | Nom du marqueur pour le spawn static d'unité | "mkr_spawn_static_unit" | Useless
+`Clean les cadavres` | Bool | Active ou désactive la suppression des cadavres | True | (le clean est fait par arma maintenant)
+`Timer pour cadavre` | Number | Temps en secondes, entre chaque vérification de suppression des cadavres | 600.0
+`Clean épave` | Bool | Active ou désactive la suppression des véhicules détruits | False
+`Timer pour épave` | Number | Temps en secondes, entre chaque vérification de suppression des épaves | 3600.0
+`Désactive Fatigue IA` | Bool | Désactive ou active la fatigue des ias | True
+`Clean inventaire véhicule ia` | Bool | Supprime l'inventaire des véhicules spawné par Lucy | True
+`Rank du leader ia` | String | Définit le grade des chefs de groupe | "COLONEL"

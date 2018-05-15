@@ -46,26 +46,27 @@ Il y a aussi des fonctions de spawn plus spécifiques :
 * GDC_fnc_lucySpawnVehicleReinforcement : pour faire spawn un groupe de renfort véhiculé qui viendra débarquer des troupes à un endroit spécifique. Cette fonction fait déjà bouger les unités, il n'est pas nécessaire de rajouter des ordres de mouvements (mais vous pouvez le faire pour les troupes qui seront débarquées si vous le souhaitez). 
 
 # Documentation des fonctions
-* Fonctions globales
-** gdc_fnc_lucyinit [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyinit)
-** gdc_fnc_lucyexecvmhc [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyexecvmhc)
-** GDC_fnc_lucyConfigLoadoutIA [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#GDC_fnc_lucyConfigLoadoutIA)
 
-* Fonctions de déplacements
-** GDC_fnc_lucyAddWaypoint [+ plus d'info](#)
-** GDC_fnc_lucyAddWaypointListMoveCycle [+ plus d'info](#)
-** GDC_fnc_lucyGroupRandomPatrol [+ plus d'info](#)
-** GDC_fnc_lucyGroupRandomPatrolFixPoints [+ plus d'info](#)
+## Fonctions globales
+* gdc_fnc_lucyinit [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyinit)
+* gdc_fnc_lucyexecvmhc [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyexecvmhc)
+* GDC_fnc_lucyConfigLoadoutIA [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#GDC_fnc_lucyConfigLoadoutIA)
 
-* Fonctions de spawn
-** GDC_fnc_lucySpawnGroupInf [+ plus d'info](#)
-** GDC_fnc_lucySpawnGroupVehicle [+ plus d'info](#)
-** GDC_fnc_lucySpawnStaticInf [+ plus d'info](#)
-** GDC_fnc_lucySpawnVehicleReinforcement [+ plus d'info](#)
+## Fonctions de déplacements
+* GDC_fnc_lucyAddWaypoint [+ plus d'info](#)
+* GDC_fnc_lucyAddWaypointListMoveCycle [+ plus d'info](#)
+* GDC_fnc_lucyGroupRandomPatrol [+ plus d'info](#)
+* GDC_fnc_lucyGroupRandomPatrolFixPoints [+ plus d'info](#)
 
-* Fonctions utiles
-** GDC_fnc_lucyAICleaner [+ plus d'info](#)
-** GDC_fnc_lucyAISetConfig [+ plus d'info](#)
-** GDC_fnc_lucyGetNearestPlayer [+ plus d'info](#)
-** GDC_fnc_lucyGetRandomFormation [+ plus d'info](#)
-** GDC_fnc_lucyVehicleRemoveItems [+ plus d'info](#)
+## Fonctions de spawn
+* GDC_fnc_lucySpawnGroupInf [+ plus d'info](#)
+* GDC_fnc_lucySpawnGroupVehicle [+ plus d'info](#)
+* GDC_fnc_lucySpawnStaticInf [+ plus d'info](#)
+* GDC_fnc_lucySpawnVehicleReinforcement [+ plus d'info](#)
+
+## Fonctions utiles
+* GDC_fnc_lucyAICleaner [+ plus d'info](#)
+* GDC_fnc_lucyAISetConfig [+ plus d'info](#)
+* GDC_fnc_lucyGetNearestPlayer [+ plus d'info](#)
+* GDC_fnc_lucyGetRandomFormation [+ plus d'info](#)
+* GDC_fnc_lucyVehicleRemoveItems [+ plus d'info](#)

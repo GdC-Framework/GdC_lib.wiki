@@ -53,20 +53,20 @@ Il y a aussi des fonctions de spawn plus spécifiques :
 * GDC_fnc_lucyConfigLoadoutIA [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#GDC_fnc_lucyConfigLoadoutIA)
 
 ## Fonctions de déplacements
-* GDC_fnc_lucyAddWaypoint [+ plus d'info](#)
-* GDC_fnc_lucyAddWaypointListMoveCycle [+ plus d'info](#)
-* GDC_fnc_lucyGroupRandomPatrol [+ plus d'info](#)
-* GDC_fnc_lucyGroupRandomPatrolFixPoints [+ plus d'info](#)
+* GDC_fnc_lucyAddWaypoint [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Move-functions#gdc_fnc_lucyaddwaypoint)
+* GDC_fnc_lucyAddWaypointListMoveCycle [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Move-functions#gdc_fnc_lucyaddwaypointlistmovecycle)
+* GDC_fnc_lucyGroupRandomPatrol [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Move-functions#gdc_fnc_lucygrouprandompatrol)
+* GDC_fnc_lucyGroupRandomPatrolFixPoints [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Move-functions#gdc_fnc_lucygrouprandompatrolfixpoints)
 
 ## Fonctions de spawn
-* GDC_fnc_lucySpawnGroupInf [+ plus d'info](#)
-* GDC_fnc_lucySpawnGroupVehicle [+ plus d'info](#)
-* GDC_fnc_lucySpawnStaticInf [+ plus d'info](#)
-* GDC_fnc_lucySpawnVehicleReinforcement [+ plus d'info](#)
+* GDC_fnc_lucySpawnGroupInf [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Spawn-functions#gdc_fnc_lucyspawngroupinf)
+* GDC_fnc_lucySpawnGroupVehicle [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Spawn-functions#gdc_fnc_lucyspawngroupvehicle)
+* GDC_fnc_lucySpawnStaticInf [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Spawn-functions#gdc_fnc_lucyspawnstaticinf)
+* GDC_fnc_lucySpawnVehicleReinforcement [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Spawn-functions#gdc_fnc_lucyspawnvehiclereinforcement)
 
 ## Fonctions utiles
 * GDC_fnc_lucyAICleaner [+ plus d'info](#)
 * GDC_fnc_lucyAISetConfig [+ plus d'info](#)
-* GDC_fnc_lucyGetNearestPlayer [+ plus d'info](#)
-* GDC_fnc_lucyGetRandomFormation [+ plus d'info](#)
+* GDC_fnc_lucyGetNearestPlayer [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Utils-Functions#gdc_fnc_lucygetnearestplayer)
+* GDC_fnc_lucyGetRandomFormation [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Utils-Functions#gdc_fnc_lucygetrandomformation)
 * GDC_fnc_lucyVehicleRemoveItems [+ plus d'info](#)

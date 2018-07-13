@@ -39,7 +39,7 @@ A lancer depuis le init.sqf ou le initplayerlocal.sqf
 6. _(optionnel)_ **BOOL** - Si "false" l'hélicoptère ne peut pas être détruit (default: true)
 ### Exemples
 La fonction avec les paramètres optionnels par défaut donne ça :  
-`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",[0,0,0],true] call GDC_fnc_extra;`  
+`["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",[0,0,0],true,true] call GDC_fnc_extra;`  
 Ce qui revient donc à écrire ça :  
 `["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F"] call GDC_fnc_extra;`  
 Dans ce cas, la position de spawn de l'hélico est aléatoire et l'extraction met fin à la mission.  

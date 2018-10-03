@@ -26,4 +26,4 @@ NOTE : cette commande ne fonctionne pas pour des sons qui ont été définis com
 [playMusic](https://community.bistudio.com/wiki/playMusic) permet de jouer une musique dont le volume dépend du paramètre de volume de la musique tel que configuré dans les options audio du jeu du joueur.  
 Pour cette commande on utilise le classname du son.  
 Exemple :  
-`playMusic "gdc_lib_sound_music_unairdorient"`
+`playMusic "gdc_lib_sound_music_unairdorient";`

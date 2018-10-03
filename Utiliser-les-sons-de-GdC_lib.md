@@ -1,5 +1,6 @@
 L'addon **_gdc_lib_sound_** contient des sons crées par des canards.  
-Cette page vous explique comment les utiliser.
+Cette page vous explique comment les utiliser.  
+[Lien vers la config](https://github.com/GdC-Framework/GdC_lib/blob/master/gdc_lib_sound/CfgMusic.hpp)
 ***
 ## Liste des sons disponibles
 ### CfgMusic

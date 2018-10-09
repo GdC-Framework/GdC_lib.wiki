@@ -84,12 +84,13 @@ Actuellement tous les avions ci-dessous sont certifiés compatibles avec le scri
 		"CUP_C_AN2_CIV"
 		"CUP_C_AN2_AEROSCHROT_TK_CIV"
 		"CUP_C_AN2_AIRTAK_TK_CIV"
-	DC3/C47 de IFA3
+	IFA3
 		"LIB_C47_Skytrain"
 		"LIB_C47_RAF_bob"
 		"LIB_C47_RAF_snafu"
 		"LIB_C47_RAF"
 		"LIB_Li2"
+		"LIB_Ju52"
 ### Notes
 Si le choix de la position de la DZ est laissé aux joueurs, ils peuvent aussi définir l'axe d'approche de l'avion en définissant son point de spawn au moyen d'un marqueur nommé "AVION" et placé dans le canal global de la map.
 

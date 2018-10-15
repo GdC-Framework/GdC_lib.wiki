@@ -1,3 +1,4 @@
+[Lien vers le code](https://github.com/GdC-Framework/GdC_lib/tree/master/gdc_lib_main/functions/gdc_pluto)
 # Introduction
 PLUTO est un petit système d'IA qui a pour objectif initial de simuler une communication basique entre les différents groupes ennemis afin d'offrir une solution relativement simple au syndrome des IA qui patrouillent pépère alors qu'un autre groupe IA vient de se faire flinguer à quelques mètres de là.  
 J'ai aussi rajouté deux fonctionnalités complémentaires optionnelles qui permettent aux IA d'utiliser les informations récoltées afin d'entreprendre des actions spécifiques.  

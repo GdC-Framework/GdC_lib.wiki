@@ -22,12 +22,12 @@ Pour qu'un groupe ennemi soit révélé à un groupe IA qui n'est pas encore au 
 Cette distance est un paramètre appelé "_Reveal Range_" et il peut être modifié de différentes manières.  
 Si la condition de distance est validée, le contact ennemi est ainsi révélé au groupe IA. Ce dernier est maintenant au courant de la présence d'un contact ennemi à tel endroit et il peut entreprendre d'éventuelles _tâches spéciales_.
 ## Réaction basique au contact
-Dans arma 3, lorsqu'un groupe IA est mis au courant de la présence d'un contact ennemi, il se met en étant d’alerte et il est probable que certains de ses membres soient envoyés à la rencontre du contact si celui-ci n'est pas très loin. Si le contact ennemi disparait (éliminé ou perdu de vue pendant longtemps) le groupe IA reprend la tâche qu'il effectuait auparavant.  
+Dans arma 3, lorsqu'un groupe IA est mis au courant de la présence d'un contact ennemi, il se met en étant d’alerte et il est probable que certains de ses membres soient envoyés à la rencontre du contact si celui-ci n'est pas très loin. Si le contact ennemi disparait (éliminé ou perdu de vue pendant longtemps) le groupe IA reprend la tâche qu'il effectuait auparavant. Ceci est donc le comportement naturel de l'IA arma 3.
 Lorsqu'un contact ennemi est révélé à un groupe IA via PLUTO, il se produit la même chose à moins qu'une _tâche spéciale_ ai été assignée au groupe IA.
 ## Les tâches spéciales
 Il est possible d'assigner des _tâches spéciales_ à chacun des groupes IA d'une mission. Celles-ci sont déclenchées lorsqu'un groupe apprend l'existence d'un contact ennemi via PLUTO.
 Pour l'instant, il n'existe que deux types de _tâches spéciales_.
-- **QRF** : un groupe IA QRF abandonne sa tâche en cours et part en direction de la position du contact ennemi le plus proche afin de le trouver et de le détruire.
+- **QRF** : un groupe IA QRF abandonne sa tâche en cours et de nouveaux points de passage sont générés pour qu'il parte en direction de la position du contact ennemi le plus proche afin de le trouver et de le détruire. Le groupe IA QRF va ainsi patrouiller dans la zone où le contact ennemi a été observé j'usqu'à ce qu'un nouvel ordre de QRF lui soit donné.
 - **ARTY** (artillerie) : un groupe IA ARTY utilise la pièce d'artillerie à sa disposition afin de faire feu sur les contacts ennemis connus.  
 
 Chaque tâche spéciale dispose de paramètres qui lui sont propres et qui permettent de limiter ou modifier son déclenchement et son effet.

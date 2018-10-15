@@ -123,3 +123,20 @@ if (isServer) then {
 	[opfor] call GDC_fnc_pluto;
 };
 ```
+### Presse papier :
+Quelques lignes à copier coller dans votre mission pour régler les paramètres de PLUTO au cas par cas.  
+```sqf
+(group this) setVariable ["PLUTO_ORDER","QRF"];
+(group this) setVariable ["PLUTO_ORDER","ARTY"];
+(group this) setVariable ["PLUTO_ORDER","IGNORE"];
+(group this) setVariable ["PLUTO_REVEALRANGE",1000];
+(group this) setVariable ["PLUTO_SENSORRANGE",1500];
+(group this) setVariable ["PLUTO_QRFTIMEOUT",120];
+(group this) setVariable ["PLUTO_QRFRANGE",1000]; // Peut aussi être une zone (marker/trigger) dans ce cas l'action ne se déclenche que si la cible est dans la zone
+(group this) setVariable ["PLUTO_QRFDELAY",[20,30,60]];
+(group this) setVariable ["PLUTO_ARTYTIMEOUT",240];
+(group this) setVariable ["PLUTO_ARTYRANGE",2000]; // Peut aussi être une zone (marker/trigger) dans ce cas l'action ne se déclenche que si la cible est dans la zone
+(group this) setVariable ["PLUTO_ARTYDELAY",[20,30,60]];
+(group this) setVariable ["PLUTO_ARTYROUNDS",[1,2,4]];
+(group this) setVariable ["PLUTO_ARTYERROR",[0,40,100]];
+```

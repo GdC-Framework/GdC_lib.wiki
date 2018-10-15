@@ -107,7 +107,7 @@ Les paramètres qui peuvent être définis au cas par cas sont les suivants :
 ### Debug : 
 Il est possible d'activer le mode debug de PLUTO en utilisant la variable ci-dessous :
 ```sqf
-gdc_plutoDebug = false;
+gdc_plutoDebug = true;
 ```
 ### Interrompre PLUTO : 
 Il est possible d'interrompre la boucle de PLUTO en cours de mission en utilisant la variable ci-dessous : 

@@ -46,6 +46,7 @@ Chaque comportement souhaité a des effets sensiblement différent selon le grou
 
 ## Ordres internes
 Les valeurs pouvant être dans la variable `"GAIA_Order"` :
+Ce sont plutôt des variables internes, mais selon le comportement demandé, voici les différentes actions que Gaia sélectionnera selon les cas
 
 * DoFortify
 * DoClear

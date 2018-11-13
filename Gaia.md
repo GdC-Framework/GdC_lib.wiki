@@ -4,9 +4,25 @@ Gaia permet de micro gérer les différentes unités IA en leur donnant des ordr
 Les IAs pourront utiliser les véhicules pour se déplacer
 
 Si vous n'avez pas besoin de configuration spécifique, il suffit d'écrire dans votre **init.sqf** :
+
 `
 // Init gaia
 [] call GDC_gaia_fnc_init;
 `
 
-Dans le cas contraire, n'hésitez pas à regarder le code https://github.com/GdC-Framework/GdC_lib/blob/master/gdc_lib_main/functions/gdc_gaia/fn_init.sqf pour avoir la liste des paramètres et leur ordre, si vous n'avez besoin que du 3ème paramètre, vous pouvez écrire _[nil, nil, PARAM3] call GDC_gaia_fnc_init_
+Dans le cas contraire, n'hésitez pas à regarder le code [fn_init.sqf](https://github.com/GdC-Framework/GdC_lib/blob/master/gdc_lib_main/functions/gdc_gaia/fn_init.sqf) pour avoir la liste des paramètres et leur ordre, si vous n'avez besoin que du 3ème paramètre, vous pouvez écrire `[nil, nil, PARAM3] call GDC_gaia_fnc_init`
+
+
+## Donner des ordres
+
+`(group this) setVariable ["GAIA_ZONE_INTEND",["mkr_zone_1", "MOVE"]];`
+
+Cette ligne est à mettre dans l'init d'une unité. Elle vise tout le groupe, demandant à Gaia de simplement patrouiller dans la zone.
+
+`(group this)` peut être remplacer par simplement `this` si on est dans l'init du groupe.
+
+`"GAIA_ZONE_INTEND"` est le nom de la variable qui est utilisé pour demander à gaia d'exécuter un ordre.
+
+`"mkr_zone_1"` est la zone dans laquelle le groupe devra se déplacer.
+
+`"MOVE"` est l'ordre donné au groupe, ici se déplacer simplement.

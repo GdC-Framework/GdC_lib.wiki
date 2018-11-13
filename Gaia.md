@@ -26,3 +26,41 @@ Cette ligne est à mettre dans l'init d'une unité. Elle vise tout le groupe, de
 `"mkr_zone_1"` est la zone dans laquelle le groupe devra se déplacer.
 
 `"MOVE"` est l'ordre donné au groupe, ici se déplacer simplement.
+
+### Alternative
+Une alternative existe pour simplifier l'écriture, depuis le groupe ou depuis du code
+`["_group", "_zone", "_intend"] call GDC_Gaia_fnc_controlGroup`
+
+* _group: le groupe concerné (rappel `group this` pour récupérer le group de l'unité)
+* _zone: La zone concerné par l'ordre
+* _intent: L'ordre à donner aux unités
+
+A noter que cette méthode ne permet de ne donner qu'un seul ordre, et supprimera tout les précédents.
+
+## Ordres disponibles
+Les valeurs pouvant être dans la variable `"GAIA_zone_intend"` :
+
+* MOVE
+* NOFOLLOW
+* FORTIFY
+
+Chaque comportement souhaité a des effets sensiblement différent selon le groupe concerné, s'ils ont un mortiers, un véhicule terrestre ou encore un hélicoptère.
+
+
+## Ordres internes
+Les valeurs pouvant être dans la variable `"GAIA_Order"` :
+
+* DoFortify
+* DoClear
+* DoPatrol
+* DoRecon
+* DoAttack
+* DoHide
+* DoMortar
+* DoArtillery
+* DoTransport
+* DoCAS
+* DoSupport
+* DoGuard
+* DoPark
+* DoWait

@@ -9,6 +9,10 @@ Si vous n'avez pas besoin de configuration spécifique, il suffit d'écrire dans
 
 Dans le cas contraire, n'hésitez pas à regarder le code [fn_init.sqf](https://github.com/GdC-Framework/GdC_lib/blob/master/gdc_lib_main/functions/gdc_gaia/fn_init.sqf) pour avoir la liste des paramètres et leur ordre, si vous n'avez besoin que du 3ème paramètre, vous pouvez écrire `[nil, nil, PARAM3] call GDC_gaia_fnc_init`
 
+Une petite aide vous permet de cacher les marqueurs préfixé par `"gaia_***"`. Copier ce code dans le `initClient.sqf`
+
+`[] call GDC_Gaia_fnc_hideGaiaMarker;`
+
 
 ## Donner des ordres
 

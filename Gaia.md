@@ -5,10 +5,7 @@ Les IAs pourront utiliser les véhicules pour se déplacer
 
 Si vous n'avez pas besoin de configuration spécifique, il suffit d'écrire dans votre **init.sqf** :
 
-`
-// Init gaia
-[] call GDC_gaia_fnc_init;
-`
+`[] call GDC_gaia_fnc_init;`
 
 Dans le cas contraire, n'hésitez pas à regarder le code [fn_init.sqf](https://github.com/GdC-Framework/GdC_lib/blob/master/gdc_lib_main/functions/gdc_gaia/fn_init.sqf) pour avoir la liste des paramètres et leur ordre, si vous n'avez besoin que du 3ème paramètre, vous pouvez écrire `[nil, nil, PARAM3] call GDC_gaia_fnc_init`
 

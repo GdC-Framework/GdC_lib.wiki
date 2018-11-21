@@ -7,7 +7,7 @@ J'ai aussi rajouté deux fonctionnalités complémentaires optionnelles qui perm
 - Il est possible de désigner des groupes IA "QRF" qui ont pour rôle d'attaquer les ennemis ainsi repérés.  
 - Il est possible de désigner des groupes "artillerie" qui peuvent bombarder les ennemis ainsi repérés.  
 ### Ce que PLUTO ne fait pas : 
-PLUTO n'est pas GAIA. Bien que PLUTO empreinte à GAIA une partie de son fonctionnement (notamment pour la récolte de d'information), il n'est pas aussi approfondi dans la mesure où il ne vise pas à simuler un système complet de gestion dynamique des groupes IA. PLUTO est plutôt une surcouche qui peut être appliquée sur une mission classique crée dans l'éditeur.  
+PLUTO n'est pas GAIA. Bien que PLUTO emprunte à GAIA une partie de son fonctionnement (notamment pour la récolte de d'information), il n'est pas aussi approfondi dans la mesure où il ne vise pas à simuler un système complet de gestion dynamique des groupes IA. PLUTO est plutôt une surcouche qui peut être appliquée sur une mission classique crée dans l'éditeur.  
 Par exemple, cela veut dire que PLUTO ne gère pas les patrouilles où les renforts scriptés des IA (le système de QRF inclu n'est pas un système de renfort).  
 En somme, PLUTO n'intervient réellement dans la mission qu'à partir du moment où les IA ont repéré des ennemis.  
 

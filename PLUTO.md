@@ -45,10 +45,10 @@ Pour exécuter la fonction en utilisant les paramètres par défaut, utilisez la
 [opfor] call GDC_fnc_pluto;
 ``` 
 
-Le comportement de PLUTO dépend d'un certain nombre de paramètres qui peuvent être modifiés de manière globale et au cas par cas. Les paramètres globaux utilisent des valeurs par défaut si ils ne sont pas définis par le créateur de missions.
+Le comportement de PLUTO dépend d'un certain nombre de paramètres qui peuvent être modifiés de manière globale et au cas par cas. Les paramètres globaux utilisent des valeurs par défaut s'ils ne sont pas définis par le créateur de missions.
 Si un paramètre est défini au cas par cas pour une unité, le paramètre global n'est pas utilisé pour cette unité mais reste valable pour toutes les autres.
 ## Paramètres globaux
-Pour exécuter la fonction en modifiant les paramètres par globaux utilisez les lignes de code ci-dessous et modifiez les paramètres à votre convenance.  
+Pour exécuter la fonction en modifiant les paramètres par défaut globaux utilisez les lignes de code ci-dessous et modifiez les paramètres à votre convenance.  
 ```SQF
 [
 	independent,		//0 camp

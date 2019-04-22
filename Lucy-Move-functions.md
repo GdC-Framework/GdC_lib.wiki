@@ -115,3 +115,88 @@ inf_group4 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander"
 	Returns:
 	Nothing
 ```
+
+## GDC_fnc_lucyReinforcement
+
+```cpp
+_group = [getMarkerPos "mkr_group_inf", opfor, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;
+[
+	_group,
+	[[7507.22,10702.8,0],[7639.91,10723,0]],
+	"true",
+	[0,0,0],
+	["NORMAL","AWARE","YELLOW"],
+	"NO CHANGE",
+	"SAD",
+	["FULL","COMBAT","RED"],
+	"NO CHANGE",
+	"",
+	0
+] call GDC_fnc_lucyReinforcement;
+```
+
+```cpp
+	Author: Sparfell
+
+	Description:
+	Assign a reinforcement Path to a group with possibility to execute code and/or patrol upon reaching final destination
+
+	Parameter(s):
+		0 : GROUP - the affected group
+		1 : ARRAY - Array of WP positions
+		2 (optional): STRING - condition before the group starts its move - Default is "true"
+		3 (optional): ARRAY - time before the group starts its move [min,mid,max] - Default is [0,0,0]
+		4 (optional): ARRAY - Array for group travel waypoints behaviour [speed, behaviour, combat mode] - Default is ["NORMAL","AWARE","YELLOW"]
+		6 (optional): STRING - travel group formation (NO CHANGE, RANDOM, COLUMN, STAG COLUMN, WEDGE, ECH LEFT, ECH RIGHT, VEE, LINE, FILE, DIAMOND) - Default is "NO CHANGE"
+		+ (optional): STRING - Type of the last WP - Default is "SAD"
+		7 (optional): ARRAY - Array for group last waypoint behaviour [speed, behaviour, combat mode] - Default is ["FULL","COMBAT","RED"]
+		8 (optional): STRING - last WP group formation (NO CHANGE, RANDOM, COLUMN, STAG COLUMN, WEDGE, ECH LEFT, ECH RIGHT, VEE, LINE, FILE, DIAMOND) - Default is "NO CHANGE"
+		9 (optional): STRING - code executed when the group reaches its last waypoint - Default is ""
+		10 (optional): NUMBER or STRING - Default is 0
+				NUMBER : radius. If > 0 the group will patrol around its last waypoint in the given radius (predefined path)
+				STRING : marker. The group will patrol randomly in the given marker
+
+	Returns:
+	Nothing
+```
+
+## GDC_fnc_lucyTransportReinforcement
+
+```cpp
+_veh = [[6482.23,10619.5,0],blufor,"B_Heli_Transport_01_F",["B_Helipilot_F"],90,["FLY",50,0]] call GDC_fnc_lucySpawnVehicle;
+_veh = _veh#1;
+_group = [[6688.85,10837.9,0],blufor,["B_Soldier_TL_F","B_Soldier_F","B_Soldier_F","B_soldier_AR_F","B_soldier_LAT_F"]] call GDC_fnc_lucySpawnGroupInf;
+[
+	_veh,
+	_group,
+	[[7354.54,10644.9,0]],
+	[[185.324,10333.1,0]],
+	["FULL", "CARELESS", "GREEN"],
+	"true",
+	[0,0,0],
+	"",
+	true
+] call GDC_fnc_lucyTransportReinforcement;
+```
+
+```cpp
+	Author: Sparfell
+
+	Description:
+	Load a group in a vehicle in order to be transported to an area
+
+	Parameter(s):
+		0 : OBJECT - transport vehicle
+		1 : GROUP - infantry transported in cargo
+		2 : ARRAY - Array of positions to go to unload position - Last position is unload position
+		3 (optional): ARRAY - Array of positions to go out of the area - Default is []
+		4 (optional): ARRAY - Array for vehicle waypoints behaviour [speed, behaviour, combat mode] - Default is ["FULL", "CARELESS", "GREEN"]
+		5 (optional): STRING - condition before the vehicle starts its move - Default is "true"
+		6 (optional): ARRAY - time before the vehicle starts its move [min,mid,max] - Default is [0,0,0]
+		7 (optional): STRING - code executed when the vehicle reaches its unload waypoint - Default is ""
+		8 (optional): BOOL - Enable/Disable delete of vehicle after action - it must be more than 3km of each player - Default is true
+
+	Returns:
+	Nothing
+```
+

@@ -62,9 +62,8 @@ Il y a aussi des fonctions de spawn plus spécifiques :
 
 ## Fonctions de spawn
 * GDC_fnc_lucySpawnGroupInf [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Spawn-functions#gdc_fnc_lucyspawngroupinf)
-* GDC_fnc_lucySpawnGroupVehicle [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Spawn-functions#gdc_fnc_lucyspawngroupvehicle)
+* GDC_fnc_lucySpawnVehicle [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Spawn-functions#gdc_fnc_lucyspawnvehicle)
 * GDC_fnc_lucySpawnStaticInf [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Spawn-functions#gdc_fnc_lucyspawnstaticinf)
-* GDC_fnc_lucySpawnVehicleReinforcement [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-Spawn-functions#gdc_fnc_lucyspawnvehiclereinforcement)
 
 ## Fonctions utiles
 * GDC_fnc_lucyAICleaner [+ plus d'info](#)

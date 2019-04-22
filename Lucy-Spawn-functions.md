@@ -23,7 +23,8 @@ inf_group1 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander"
 
 ```cpp
 _veh = [
-	getMarkerPos "mkr_group_vehicle", west, 
+	getMarkerPos "mkr_group_vehicle",
+	west, 
 	["rhs_btr80_msv"], 
 	["rhs_msv_armoredcrew","rhs_msv_armoredcrew","rhs_msv_armoredcrew"],
 	0,

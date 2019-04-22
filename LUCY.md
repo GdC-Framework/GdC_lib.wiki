@@ -10,7 +10,7 @@
 *Inconvénients* : 
 * ennemis non visibles directement sur Eden (vu qu'ils vont spawn en direct pendant la mission, vous devrez lancer la mission pour les voir), ainsi que leurs waypoints (qui seront représentés par des marqueurs généralement)
 * nécessite de faire pas mal de scripts et de comprendre comment ça fonctionne
-* complexité de certaines fonctions (oui **GDC_fnc_lucySpawnVehicleReinforcement**, c'est toi qu'on regarde)
+* complexité de certaines fonctions (oui **GDC_fnc_lucyReinforcement**, c'est toi qu'on regarde)
 
 Chaque fonction est fournie avec une multitude de paramètres afin de coller au maximum à ce qu'il est possible de faire dans l'éditeur. Il est très vivement recommandé de s'inspirer très fortement des exemples de cette page : copié/collé de la fonction, puis modification des paramètres pour s'adapter à ce que vous souhaitez faire, notamment pour certaines fonctions que même le créateur de la librairie copie/colle d'une mission à l'autre. 
 

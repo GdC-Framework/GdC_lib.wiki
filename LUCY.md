@@ -33,13 +33,15 @@ C'est un peu comme dans l'éditeur. On va faire spawn des IA, puis leur donner d
 
 Vous avez des fonctions de spawn : 
 * GDC_fnc_lucySpawnGroupInf : pour faire spawn un groupe d'infanterie
-* GDC_fnc_lucySpawnGroupVehicle : pour faire spawn un groupe avec des véhicules
+* GDC_fnc_lucySpawnVehicle : pour faire spawn un véhicule
 
 Et des fonctions d'ordres de mouvement : 
 * GDC_fnc_lucyAddWaypoint : crée un waypoint pour un groupe
 * GDC_fnc_lucyAddWaypointListMoveCycle : crée un chemin de waypoints cyclique (qui boucle) pour un groupe à partir d'une liste de marqueurs
 * GDC_fnc_lucyGroupRandomPatrol : déplace un groupe sur des waypoints définis (représentés par une liste de marqueurs) de façon aléatoire
 * GDC_fnc_lucyGroupRandomPatrolInArea : déplace un groupe de manière aléatoire dans une zone définie par un marqueur de zone
+* GDC_fnc_lucyTransportReinforcement : Ordonne à un véhicule donné de transporter un groupe d'infanterie donné (fonction de renfort)
+* GDC_fnc_lucyReinforcement : Ordonne à un groupe donné de se déplacer sur une position en suivant un itinéraire donné (fonction de renfort)
 
 Il y a aussi des fonctions de spawn plus spécifiques : 
 * GDC_fnc_lucySpawnStaticInf : pour faire spawn une unité "statique" seule qui ne doit pas bouger, comme un soldat dans un bunker, dans un mirador, dans un bâtiment... Attention, chaque unité a son propre groupe, 

@@ -97,3 +97,31 @@ _PosDirArray = [];
 	Returns:
 	nothing
 ```
+
+
+## GDC_fnc_lucySpawnGroupInfParadrop
+
+```cpp
+_group = [
+	[7922.06,8749.33,0],[7918.08,10156,0],[7898.99,13329.8,0],
+	blufor,["B_T_VTOL_01_infantry_F","B_T_Helipilot_F",300],
+	["B_Soldier_TL_F","B_Soldier_F","B_Soldier_F","B_soldier_AR_F","B_soldier_LAT_F"],
+	"NORMAL"
+] call GDC_fnc_lucySpawnGroupInfParadrop;
+```
+
+```cpp
+	Author: Mystery
+	Description:
+	Spawn plane with a group of infantry for paradrop
+	Parameter(s):
+		0 : ARRAY - Position or array of positions, plane will spawn on first position
+		1 : ARRAY - Position to start the paradrop
+		2 : ARRAY - Position or array of positions after launch paradrop, vehicule will be send far far away from the last point to be destroyed
+		3 : SIDE - Side (WEST, EAST, INDEPENDENT, CIVILIAN)
+		4 : ARRAY - Config for the plane ["plane class name", "pilot class name", "plane altitude (m)", "plane speed (m/s)" (optional)]
+		5 : ARRAY - Array of infantry soldiers (the group which will be paradropped)
+		6 (optional) : STRING - Speed mode of the vehicle - LIMITED, NORMAL, FULL (Default "LIMITED")
+	Returns:
+	[The group which will be paradropped, the plane group]
+```

@@ -50,9 +50,9 @@ Il y a aussi des fonctions de spawn plus spécifiques :
 # Documentation des fonctions
 
 ## Fonctions globales
-* gdc_fnc_lucyinit [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyinit)
-* gdc_fnc_lucyexecvmhc [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyexecvmhc)
-* gdc_fnc_lucyremoteexecvmhc [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyremoteexecvmhc)
+* gdc_fnc_lucyInit [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyinit)
+* gdc_fnc_lucyExecVMHC [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyexecvmhc)
+* gdc_fnc_lucyRemoteExecVMHC [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyremoteexecvmhc)
 * GDC_fnc_lucyConfigLoadoutIA [+ plus d'info](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#GDC_fnc_lucyConfigLoadoutIA)
 
 ## Fonctions de déplacements

@@ -19,41 +19,36 @@ inf_group1 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander"
 	the new group created
 ```
 
-## GDC_fnc_lucySpawnGroupVehicle
+## GDC_fnc_lucySpawnVehicle
 
 ```cpp
-veh_group = [
-	getMarkerPos "mkr_group_vehicle", UNIT_SIDE, 
+_veh = [
+	getMarkerPos "mkr_group_vehicle", west, 
 	["rhs_btr80_msv"], 
-	["rhs_msv_armoredcrew"],
-	[["rhs_msv_armoredcrew"]],
-	[["rhs_msv_rifleman", "rhs_msv_rifleman"]],
-	true,
+	["rhs_msv_armoredcrew","rhs_msv_armoredcrew","rhs_msv_armoredcrew"],
 	0,
-	15.0,
 	["NONE", 0, 0]
-] call GDC_fnc_lucySpawnGroupVehicle;
+	-1,
+] call GDC_fnc_lucySpawnVehicle;
 ```
 
 ```cpp
+	Author: Mystery, Sparfell
+
 	Description:
-	Spawn a reinforcement group with a vehicle to drop them
+	Spawn a vehicle manned by AI
 
 	Parameter(s):
 		0 : ARRAY - Spawn position
-        1 : STRING - Group Side (WEST, EAST, INDEPENDENT, CIVILIAN)
-        2 : ARRAY - Array of type of vehicles (Vehicles will spawn empty)
-        3 : ARRAY - Array of infantry drivers (they will be forced to go to driver positions)
-        4 (optional): ARRAY - Array of arrays of infantry gunners (they will be forced to go to gunners positions) - Format [["SOLDIER"], ["SOLDIER", SOLDIER"], []]
-        5 (optional): ARRAY - Array of arrays of infantry soldiers (in case of multiple vehicles, you can set multiple arrays like gunners)
-        6 (optional): BOOLEAN - Force soldiers to go in cargo of vehicles (true : go in cargo, false : nothing - Extra soldiers will spawn next to the vehicle) - Default is True
-        7 (optional): NUMBER - Vehicles direction (Azimuth 0 - 360) - Default is 0
-        8 (optional): NUMBER - Space between each vehicle spawned - Default is 20 meters.
-        9 (optional): ARRAY - Array flying parameters [Special(NONE, FLY, FORM), Altitude(m) , Speed (m/s)] - Default is ["NONE", 0, 0] - Use them only for aerial vehicles
-        10 (optional): NUMBER - Units skill level between 0 and 1 - If not set, no level is set (use the default level)
+		1 : STRING - Group Side (WEST, EAST, INDEPENDENT, CIVILIAN)
+		2 : STRING - type of vehicle (Vehicle will spawn empty)
+		3 : ARRAY of STRINGs - Vehicle crew classnames
+		4 (optional): NUMBER - Vehicles direction (Azimuth 0 - 360) - Default is 0
+		5 (optional): ARRAY - Array flying parameters [Special(NONE, FLY, FORM), Altitude(m) , Speed (m/s)] - Default is ["NONE", 0, 0] - Use them only for aerial vehicles
+		6 (optional): NUMBER - Units skill level between 0 and 1 - If not set, no level is set (use the default level)
 
 	Returns:
-	An array which contains: [New group created, list of all group vehicles]
+	An array which contains: [New group created, New vehicle created]
 ```
 
 ## GDC_fnc_lucySpawnStaticInf

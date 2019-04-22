@@ -32,6 +32,19 @@ Paramètre | Type | Description | Valeur par défaut
 ---------- | ----------- | ------------------- | -------------
 `script` | String | Fichier ou commandes à exécuter | 
 
+## GDC_fnc_lucyRemoteExecVMHC
+
+Sécurise le lancement d'un script sur HC depuis n'importe quel contexte
+
+Exemple
+```cpp
+["script.sqf"] call GDC_fnc_lucyRemoteExecVMHC;
+```
+
+Paramètre | Type | Description | Valeur par défaut
+---------- | ----------- | ------------------- | -------------
+`script` | String | Fichier ou commandes à exécuter | 
+
 ## GDC_fnc_lucyConfigLoadoutIA
 
 Spécifie un script pour charger les loadouts des ia qui spawneront.

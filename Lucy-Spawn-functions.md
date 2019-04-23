@@ -28,7 +28,7 @@ _veh = [
 	["rhs_btr80_msv"], 
 	["rhs_msv_armoredcrew","rhs_msv_armoredcrew","rhs_msv_armoredcrew"],
 	0,
-	["NONE", 0, 0]
+	["NONE", 0, 0],
 	-1
 ] call GDC_fnc_lucySpawnVehicle;
 ```

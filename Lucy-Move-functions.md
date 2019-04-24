@@ -171,7 +171,7 @@ _group = [[6688.85,10837.9,0],blufor,["B_Soldier_TL_F","B_Soldier_F","B_Soldier_
 	_group,
 	[[7354.54,10644.9,0]],
 	[[185.324,10333.1,0]],
-	["FULL", "CARELESS", "GREEN"],
+	["NORMAL", "CARELESS", "GREEN"],
 	"true",
 	[0,0,0],
 	"",
@@ -190,7 +190,7 @@ _group = [[6688.85,10837.9,0],blufor,["B_Soldier_TL_F","B_Soldier_F","B_Soldier_
 		1 : GROUP - infantry transported in cargo
 		2 : ARRAY - Array of positions to go to unload position - Last position is unload position
 		3 (optional): ARRAY - Array of positions to go out of the area - Default is []
-		4 (optional): ARRAY - Array for vehicle waypoints behaviour [speed, behaviour, combat mode] - Default is ["FULL", "CARELESS", "GREEN"]
+		4 (optional): ARRAY - Array for vehicle waypoints behaviour [speed, behaviour, combat mode] - Default is ["NORMAL", "CARELESS", "GREEN"]
 		5 (optional): STRING - condition before the vehicle starts its move - Default is "true"
 		6 (optional): ARRAY - time before the vehicle starts its move [min,mid,max] - Default is [0,0,0]
 		7 (optional): STRING - code executed when the vehicle reaches its unload waypoint - Default is ""

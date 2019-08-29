@@ -20,7 +20,7 @@ Les joueurs peuvent aussi donner des ordres à l'hélicoptère lorsqu'ils sont �
 		3 : STRING - classname of the helicopter
 		4 : ARRAY - position (helicopter spawn position)
 		5 (Optional): NUMBER - direction of helicopter at spawn position (default: 0)
-		6 (Optional): BOOL - the helicopter can be destroyed (default: false)
+		6 (Optional): BOOL - the helicopter cannot be destroyed (default: false)
 
 	Returns:
 	nothing
@@ -33,7 +33,7 @@ A lancer depuis le init.sqf
 3. **STRING** - classname de l'hélicoptère choisit
 4. **ARRAY** - position [x,y,z] sur laquelle l'hélicoptère spawn (il est crée par script au début de la mission).
 5. _(optionnel)_ **NUMBER** - direction de l'hélicoptère au spawn (default: 0)
-6. _(optionnel)_ **BOOL** - l'hélicoptère peut-il être détruit ? (oui:true ou non:false) (default: false)
+6. _(optionnel)_ **BOOL** - l'hélicoptère est-il indestructible ? (oui:true ou non:false) (default: false)
 ### Exemples
 La fonction avec les paramètres optionnels par défaut donne ça :  
 `["ACRE_PRC148",5,blufor,"B_Heli_Light_01_F",(MarkerPos "mk_spawnHelico"),0,false] call GDC_fnc_choppa;`  

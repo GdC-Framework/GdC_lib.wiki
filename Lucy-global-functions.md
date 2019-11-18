@@ -1,6 +1,6 @@
 ## GDC_fnc_lucyInit
 
-Initialise les fonctions de Lucy, les fonctions pourront provoquer des erreurs si celle-ci n'est pas appelé avant.
+Initialise les fonctions de Lucy, les fonctions pourront provoquer des erreurs si celle-ci n'est pas appelée avant.
 
 Exemple
 ```cpp

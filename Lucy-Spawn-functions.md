@@ -58,7 +58,7 @@ _veh = [
 ["CUP_O_TK_INS_Commander", [[22956.5,18882.3,8.84036,33.027],[22965,18876.1,8.83073,33.027],[22959.9,18873.4,5.32645,199.545]], EAST] call GDC_fnc_lucySpawnStaticInf;
 ```
 
-Pour avoir les positions, posé vos unités dans l'éditeur. Sélectionnez plusieurs unités et lancer le script suivant dans la console de debug de l'éditeur. Vous n'aurez plus qu'à copier les positions qui seront mis dans votre presse papier directement.
+Pour avoir les positions, posez vos unités dans l'éditeur. Sélectionnez plusieurs unités et lancez le script suivant dans la console de debug de l'éditeur. Vous n'aurez plus qu'à copier les positions qui seront mis dans votre presse papier directement.
 ```cpp
 _PosDirArray = [];
     { 

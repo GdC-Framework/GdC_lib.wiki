@@ -46,4 +46,4 @@ Dans le cas ci-dessous, seuls les unités p5, p6, p7 et p8 sont déplacées dans
 
 Dans le cas ci-dessous, le marqueur "mk_obj" est placé sur l'objectif ennemi, la position de spawn de l'hélicoptère est définie telle que la position de la LZ choisie par les joueurs est sur le segment qui relie "mk_obj" à la position de spawn de l'hélicoptère :  
 ("mk_obj" --- "mk_lz" --- Spawn de l'hélico)  
-`["mk_lz","B_Heli_Transport_03_F",civilian,[],"SERGEANT","mk_obj"] cGDC_fnc_chooseIAHelicoInsert;`  
+`["mk_lz","B_Heli_Transport_03_F",civilian,[],"SERGEANT","mk_obj"] call GDC_fnc_chooseIAHelicoInsert;`  

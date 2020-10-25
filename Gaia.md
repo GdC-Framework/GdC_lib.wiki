@@ -41,12 +41,15 @@ A noter que cette méthode ne permet de ne donner qu'un seul ordre, et supprimer
 ## Ordres disponibles
 Les valeurs pouvant être dans la variable `"GAIA_zone_intend"` :
 
-* MOVE
-* NOFOLLOW
-* FORTIFY
+* **MOVE** : Patrouille dans la zone, cependant si des ennemis ont été repéré, le groupe partira en chasse, où qu'ils soient sur la carte.
+* **NOFOLLOW** : Patrouille dans la zone, chassera des cibles détectées si ceux-ci sont à proximité ou dans la zone, mais n'en sortiront pas.
+* **FORTIFY ** : Ordonne au groupe de fortifié la zone via la fonction de CBA ([CBA_fnc_taskDefend](https://cbateam.github.io/CBA_A3/docs/files/ai/fnc_taskDefend-sqf.html))
 
 Chaque comportement souhaité a des effets sensiblement différent selon le groupe concerné, s'ils ont un mortiers, un véhicule terrestre ou encore un hélicoptère.
 
+### Combo possible :
+Un groupe ayant l'ordre **MOVE**, cherchera à arriver au plus vite sur la zone de combat, et demandera aux groupes véhiculés à proximité et disponible (terrestre ou aérienne, selon la distance). Ce véhicule se dirigera vers eux afin de les prendre et les emmener à proximité de la zone de combat afin de les laisser finir à pied.
+Dans le cas où ce groupe véhiculé a comme ordre **NOFOLLOW** ils repartiront dans la zone qu'ils ont à protéger, et ne prendront pas de nouveau groupe tant qu'ils n'auront pas fini leur ordre de rejoindre leur propre zone.
 
 ## Ordres internes
 Les valeurs pouvant être dans la variable `"GAIA_Order"` :

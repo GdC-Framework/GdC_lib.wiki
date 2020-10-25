@@ -49,6 +49,7 @@ Chaque comportement souhaité a des effets sensiblement différent selon le grou
 
 ### Combo possible :
 Un groupe ayant l'ordre **MOVE**, cherchera à arriver au plus vite sur la zone de combat, et demandera aux groupes véhiculés à proximité et disponible (terrestre ou aérienne, selon la distance). Ce véhicule se dirigera vers eux afin de les prendre et les emmener à proximité de la zone de combat afin de les laisser finir à pied.
+
 Dans le cas où ce groupe véhiculé a comme ordre **NOFOLLOW** ils repartiront dans la zone qu'ils ont à protéger, et ne prendront pas de nouveau groupe tant qu'ils n'auront pas fini leur ordre de rejoindre leur propre zone.
 
 ## Ordres internes

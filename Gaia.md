@@ -43,7 +43,7 @@ Les valeurs pouvant être dans la variable `"GAIA_zone_intend"` :
 
 * **MOVE** : Patrouille dans la zone, cependant si des ennemis ont été repéré, le groupe partira en chasse, où qu'ils soient sur la carte.
 * **NOFOLLOW** : Patrouille dans la zone, chassera des cibles détectées si ceux-ci sont à proximité ou dans la zone, mais n'en sortiront pas.
-* **FORTIFY ** : Ordonne au groupe de fortifié la zone via la fonction de CBA ([CBA_fnc_taskDefend](https://cbateam.github.io/CBA_A3/docs/files/ai/fnc_taskDefend-sqf.html))
+* **FORTIFY** : Ordonne au groupe de fortifié la zone via la fonction de CBA ([CBA_fnc_taskDefend](https://cbateam.github.io/CBA_A3/docs/files/ai/fnc_taskDefend-sqf.html))
 
 Chaque comportement souhaité a des effets sensiblement différent selon le groupe concerné, s'ils ont un mortiers, un véhicule terrestre ou encore un hélicoptère.
 

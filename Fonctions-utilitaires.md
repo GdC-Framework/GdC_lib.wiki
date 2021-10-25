@@ -8,7 +8,7 @@ Pour les effets des fonctions, la même nomenclature que le [wiki de bohémia](h
 * **GE**, l'effet de la fonction est vu par toutes les machines (Connectées au moment de l'exécution).
 * **SE**, La fonction doit être exécutée sur le serveur.
 
-Sommaire :
+### Sommaire :
 1. [GDC_fnc_addSingleUseAction](#gdc_fnc_addsingleuseaction)
 1. [GDC_fnc_addSingleUseHoldAction](#gdc_fnc_addsingleuseholdaction)
 1. [GDC_fnc_addZeusToPlayer](#gdc_fnc_addzeustoplayer)

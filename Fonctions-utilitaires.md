@@ -20,6 +20,7 @@ Pour les effets des fonctions, la même nomenclature que le [wiki de bohémia](h
 ## GDC_fnc_addSingleUseAction
 **SE**
 
+```SQF
 	/*
 		Description:
 			Add an action for all user, that should be use only one time.
@@ -53,6 +54,7 @@ Pour les effets des fonctions, la même nomenclature que le [wiki de bohémia](h
 		Returns:
 			string: Return the Action ID like AddAction
 	*/
+```
 
 Cette fonction rajoute une action molette à tous les utilisateurs (Connectés au moment de l'exécution), une fois qu'un joueur utilise cette action elle est supprimée pour tout le monde.
 Exemple : `[ordinateur, [" Récupérer les informations ", { hint "Vous savez que l'ennemi se [...]" }]] call GDC_fnc_addSingleUseAction;`.

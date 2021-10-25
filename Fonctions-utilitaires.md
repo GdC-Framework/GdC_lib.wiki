@@ -92,6 +92,7 @@ Exemple : `[ordinateur, [" Récupérer les informations ", { hint "Vous savez qu
 			string: Return the Action ID like holdActionAdd
 	*/
 
+Idem que pour GDC_fnc_addSingleUseAction, cette fois-ci pour les intéractions à maintenir.
 
 ## GDC_fnc_addZeusToPlayer
 **SE**
@@ -128,7 +129,7 @@ Version multijoueur de [GDC_fnc_addZeusToPlayer](#gdc_fnc_addzeustoplayer)
      * @author Migoyan
      */
 
-Exemple : exécuter `[] call addZeusToPlayerRemote;` en local pour rajouter un Zeus à vous même. Pour récupérer un autre joueur utiliser la commande `cursorObject` à la place en argument et ciblez l'unité voulue en exécutant la commande en local.
+Exemple : exécuter `[] call addZeusToPlayerRemote;` en local pour rajouter un Zeus à vous même. Pour récupérer un autre joueur utiliser la commande `cursorObject` en argument et ciblez l'unité voulue en exécutant la commande en local.
 Cette fonction retourne vrai si l'exécution est réussite.
 
 ## GDC_fnc_markerToDAGR

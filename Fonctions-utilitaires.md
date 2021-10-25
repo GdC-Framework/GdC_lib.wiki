@@ -1,6 +1,6 @@
 # Préambule
 
-Dans cette section vous trouverez les fonctions intégrées dans GDC_lib prévue pour les novices dans la programmation SQF. Ces fonctions sont caractérisées pour avoir un effet simple en jeu sans que le résultat doive être traité dans un script SQF par la suite.
+Dans cette section vous trouverez les fonctions intégrées dans GDC_lib prévues pour les novices dans la programmation SQF. Ces fonctions sont caractérisées pour avoir un effet simple en jeu sans que le résultat doive être traité dans un script SQF par la suite.
 Pour les effets des fonctions, la même nomenclature que le [wiki de bohémia](https://community.bistudio.com/wiki/Multiplayer_Scripting#Locality) (Voir § définitions) est utilisée :
 * **LA**, L'argument passé doit être local à la machine. Par exemple, une unité est locale à la machine du joueurs la contrôlant, les IA sont locales au serveur (ou le HC).
 * **GA**, Toutes types d'arguments acceptés même ceux locaux à une autre machine.

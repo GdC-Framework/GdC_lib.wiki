@@ -108,13 +108,13 @@ Exemple : `[ordinateur, [" Récupérer les informations ", { hint "Vous savez qu
      */
 
 Cette fonction prend en paramètre l'unité (de préférence un joueur) auquel on lie le module Zeus créé.
-Exemple :  `[] call addZeusToPlayer;`, créé un Zeus pour l'hébergeur de la partie. Pour une utilisation fiable multijoueur voir [addZeusToPlayerRemote](#addzeustoplayerremote).
+Exemple :  `[] call addZeusToPlayer;`, créé un Zeus pour l'hébergeur de la partie. Pour une utilisation fiable multijoueur voir [GDC_fnc_addZeusToPlayerRemote](#gdc_fnc_addzeustoplayerremote).
 Retourne un tableau contenant le module Zeus créé et l'unité liée passée en paramètre.
 
 ## GDC_fnc_addZeusToPlayerRemote
 **GA, GE**
 
-Version multijoueur de [addZeusToPlayer](#addzeustoplayer)
+Version multijoueur de [GDC_fnc_addZeusToPlayer](#gdc_fnc_addzeustoplayer)
 
     /**
      * @name addZeusToPlayerLocal

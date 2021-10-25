@@ -5,7 +5,7 @@ Pour les effets des fonctions, la même nomenclature que le [wiki de bohémia](h
 * **LA**, L'argument passé doit être local à la machine. Par exemple, une unité est locale à la machine du joueurs la contrôlant, les IA sont locales au serveur (ou le HC).
 * **GA**, Toutes types d'arguments acceptés même ceux locaux à une autre machine.
 * **LE**, seule la machine exécutant la fonction voit son effet.
-* **GE**, l'effet de la fonction est vu par toutes les machines (Connectés au moment de l'exécution).
+* **GE**, l'effet de la fonction est vu par toutes les machines (Connectées au moment de l'exécution).
 * **SE**, La fonction doit être exécutée sur le serveur.
 
 Sommaire :

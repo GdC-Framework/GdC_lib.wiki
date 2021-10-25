@@ -18,7 +18,7 @@ Sommaire :
 # Fonctions
 
 ## GDC_fnc_addSingleUseAction
-### SE
+**SE**
 
 	/*
 		Description:
@@ -58,7 +58,7 @@ Cette fonction rajoute une action molette à tous les utilisateurs (Connectés a
 Exemple : `[ordinateur, [" Récupérer les informations ", { hint "Vous savez que l'ennemi se [...]" }]] call GDC_fnc_addSingleUseAction;`.
 
 ## GDC_fnc_addSingleUseHoldAction
-### SE
+**SE**
 
 	/*
 		Description:
@@ -94,7 +94,7 @@ Exemple : `[ordinateur, [" Récupérer les informations ", { hint "Vous savez qu
 
 
 ## GDC_fnc_addZeusToPlayer
-### SE
+**SE**
 
     /**
      * @name addZeusToPlayer
@@ -112,7 +112,7 @@ Exemple :  `[] call addZeusToPlayer;`, créé un Zeus pour l'hébergeur de la pa
 Retourne un tableau contenant le module Zeus créé et l'unité liée passée en paramètre.
 
 ## GDC_fnc_addZeusToPlayerRemote
-### GA, GE
+**GA, GE**
 
 Version multijoueur de [addZeusToPlayer](#addzeustoplayer)
 
@@ -131,7 +131,7 @@ Exemple : exécuter `[] call addZeusToPlayerRemote;` en local pour rajouter un Z
 Cette fonction retourne vrai si l'exécution est réussite.
 
 ## GDC_fnc_markerToDAGR
-### LA, LE
+**LA, LE**
 
 	/*
 		Author: Sparfell
@@ -146,4 +146,4 @@ Cette fonction retourne vrai si l'exécution est réussite.
 		nothing
 	*/
 
-Utilisation recommandé : utilisez cette fonction dans le fichier `initPlayerLocal.sqf` (Comme pour les briefings) en tapant `[] call GDC_fnc_markerToDAGR;`.
+Utilisation recommandée : utilisez cette fonction dans le fichier `initPlayerLocal.sqf` (Comme pour les briefings) en tapant `[] call GDC_fnc_markerToDAGR;`.

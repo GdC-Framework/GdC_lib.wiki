@@ -20,7 +20,7 @@ inf_group1 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander"
 ```
 
 ## GDC_fnc_lucySpawnVehicle
-**/!\ Important :** Lucy utilise une position temporaire pour le spawn des unités, Sa valeur par défaut est le marker `"mkr_spawn_static_unit"` (voir [init](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyinit)). Si ce marker n'est pas définie dans votre mission (ou écrasé par le votre) Arma retourne la position [0, 0, 0] par défaut ce qui correspond sur la plupart des cartes à apparaître au dessus de la mer (Altis par exemple). Votre véhicule a donc une chance d'avoir le moteur détruit par l'eau et de ne pas démarrer. **Pensez donc à définir ce marker.**
+**/!\ Important :** Lucy utilise une position temporaire de spawn définie par un marker. Le marker par défaut est `"mkr_spawn_static_unit"` (voir [init](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyinit)). Or si ce marker n'est pas défini dans votre mission (ou écrasé par le votre) Arma retourne la position [0, 0, 0] par défaut ce qui correspond, pour la plupart des cartes, à apparaître au dessus de la mer (Altis par exemple). Votre véhicule a donc une chance d'avoir le moteur détruit par l'eau et de ne pas démarrer. **Pensez donc à définir ce marker.**
 
 ```cpp
 _veh = [

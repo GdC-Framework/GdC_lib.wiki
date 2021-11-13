@@ -46,7 +46,7 @@ Ici, on fait spawn un groupe de 8 unités dont le leader du groupe est de classn
 		STRING : 
 	*/
 
-Cette fonction retourne un texte contenant l'inventaire de l'unité prévue pour être montré dans un briefing. Cette fonction est utilisé dans le script post init pour afficher l'inventaire des joueurs, elle présenté ici dans le cas où l'on veut afficher l'inventaire d'une IA.
+Cette fonction retourne un texte contenant l'inventaire de l'unité prévue pour être montré dans un briefing. Exécutée en post-init chez tous les joueurs, elle peut être utilisée pour afficher l'inventaire d'une IA.
 
 ## GDC_fnc_getPositionsFromReference
 **Eden seulement**

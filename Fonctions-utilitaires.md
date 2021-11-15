@@ -110,7 +110,7 @@ Idem que pour GDC_fnc_addSingleUseAction, cette fois-ci pour les intéractions �
 
 Cette fonction prend en paramètre l'unité (de préférence un joueur) auquel on lie le module Zeus créé.
 
-Exemple :  `[] call addZeusToPlayer;`, créé un Zeus pour l'hébergeur de la partie. Pour une utilisation fiable multijoueur voir [GDC_fnc_addZeusToPlayerRemote](#gdc_fnc_addzeustoplayerremote).
+Exemple :  `[] call GDC_fnc_addZeusToPlayer;`, créé un Zeus pour l'hébergeur de la partie. Pour une utilisation fiable multijoueur voir [GDC_fnc_addZeusToPlayerRemote](#gdc_fnc_addzeustoplayerremote).
 Retourne un tableau contenant le module Zeus créé et l'unité liée passée en paramètre.
 
 ## GDC_fnc_addZeusToPlayerRemote
@@ -129,7 +129,7 @@ Version multijoueur de [GDC_fnc_addZeusToPlayer](#gdc_fnc_addzeustoplayer)
      * @author Migoyan
      */
 
-Exemple : exécuter `[] call addZeusToPlayerRemote;` en local pour rajouter un Zeus à vous même. Pour récupérer un autre joueur utiliser la commande `cursorObject` en argument et ciblez l'unité voulue en exécutant la commande en local.
+Exemple : exécuter `[] call GDC_fnc_addZeusToPlayerRemote;` en local pour rajouter un Zeus à vous même. Pour récupérer un autre joueur utiliser la commande `cursorObject` en argument et ciblez l'unité voulue en exécutant la commande en local.
 Cette fonction retourne vrai si l'exécution est réussite.
 
 ## GDC_fnc_markerToDAGR

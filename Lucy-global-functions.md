@@ -18,6 +18,7 @@ Paramètre | Type | Description | Valeur par défaut
 `Désactive Fatigue IA` | Bool | Désactive ou active la fatigue des ias | True
 `Clean inventaire véhicule ia` | Bool | Supprime l'inventaire des véhicules spawné par Lucy | True
 `Rank du leader ia` | String | Définit le grade des chefs de groupe | "COLONEL"
+`Suppression des groupes vides` | Bool | Les groupes crées via LUCY sont supprimés lorsque tous les membres sont morts | False
 
 ## GDC_fnc_lucyExecVMHC
 

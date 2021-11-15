@@ -155,6 +155,7 @@ _group = [getMarkerPos "mkr_group_inf", opfor, ["CUP_O_TK_INS_Commander", "CUP_O
 		10 (optional): NUMBER or STRING - Default is 0
 				NUMBER : radius. If > 0 the group will patrol around its last waypoint in the given radius (predefined path)
 				STRING : marker. The group will patrol randomly in the given marker
+		11 (optionnal): NUMBER - Waypoint completion radius - Default is 0
 
 	Returns:
 	Nothing
@@ -195,6 +196,7 @@ _group = [[6688.85,10837.9,0],blufor,["B_Soldier_TL_F","B_Soldier_F","B_Soldier_
 		6 (optional): ARRAY - time before the vehicle starts its move [min,mid,max] - Default is [0,0,0]
 		7 (optional): STRING - code executed when the vehicle reaches its unload waypoint - Default is ""
 		8 (optional): BOOL - Enable/Disable delete of vehicle after action - it must be more than 3km of each player - Default is true
+		9 (optionnal): NUMBER - Waypoint completion radius - Default is 0
 
 	Returns:
 	Nothing

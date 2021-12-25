@@ -4,7 +4,6 @@ Pendant le briefing, les joueurs peuvent déplacer un marqueur au moyen du bouto
 Il est possible de modifier l'effet de la fonction au moyen de plusieurs paramètres.  
 # Function Header
 	Author: Sparfell
-
 	Description:
 	this function will allow the players to choose their spawn position during the briefing by moving a marker on the map using leftmousebutton
 	
@@ -12,11 +11,11 @@ Il est possible de modifier l'effet de la fonction au moyen de plusieurs paramè
 		0 : STRING - name of the marker that will be moved, the marker defines the spawn position
 		1 (Optional): ARRAY - array fo objects that will be moved on selected position (default: []) if [] all playableunits will be moved
 		2 (Optional): STRING - rank required in order to be able to move the marker (default: "SERGEANT")
-		3 (Optional): ARRAY of STRINGs and/or OBJECTs - list of marker names or trigger names defining blacklisted areas (default: [])
+		3 (Optional): STRING or ARRAY[string] - list of marker names or trigger names defining blacklisted areas (default: [])
 		4 (Optional): NUMBER - 0: land only, 1: land and water, 2: water only (default: 1)
 		5 (Optional): NUMBER - max spawn distance from marker (default: 30)
 		6 (Optional): NUMBER - min spawn distance from terrain object (default: 4)
-
+		7 (Optional): STRING or ARRAY[string] - area where the user can move the marker, if nothing passed, the whole map is allowed (default: [])
 	Returns:
 	nothing
 # Utilisation
@@ -30,9 +29,10 @@ Seul le premier paramètre est obligatoire, tous les autres sont optionnels.
 4. (optionnel) **NUMBER** - 0 = seulement sur la terre, 1 = sur la terre et sur la mer, 2 = seulement sur la mer. (default: 1)
 5. _(optionnel)_ **NUMBER** - Distance max entre la position sélectionnée pour un objet déplacé et la position du marqueur (plus le chiffre est élevé plus les éléments déplacés sont dispersés). (default: 30)
 6. _(optionnel)_ **NUMBER** - Distance min entre la position sélectionnée pour un objet déplacé et les objets du terrain à proximité (permet de sécuriser les éléments déplacés afin qu'il ne soient pas dans des objets). (default: 4)
+7. _(optionnel)_ **ARRAY** de STRING et/ou d'OBJECT - Zones whitelistées (le joueur ne peut mettre le marqueur que dans ces zones). (default: [])
 ### Exemples
 La fonction avec les paramètres optionnels par défaut donne ça :  
-`["mk_spawn",[],"SERGEANT",[],1,30,4] call GDC_fnc_chooseSpawnPos;`  
+`["mk_spawn",[],"SERGEANT",[],1,30,4,[]] call GDC_fnc_chooseSpawnPos;`  
 Ce qui revient donc à écrire ça :  
 `["mk_spawn"] call GDC_fnc_chooseSpawnPos;`  
 

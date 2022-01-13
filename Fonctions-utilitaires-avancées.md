@@ -7,6 +7,7 @@ Dans cette section vous trouverez les fonctions intégrées dans GDC_lib prévue
 1. [GDC_fnc_getInventoryBriefing](#gdc_fnc_getinventorybriefing)
 1. [GDC_fnc_getPositionsFromReference](#gdc_fnc_getpositionsfromreference)
 1. [GDC_fnc_hasKindOfRadio](#gdc_fnc_haskindofradio)
+1. [GDC_fnc_posToGrid](#gdc_fnc_postogrid)
 1. [GDC_fnc_urlFetch](#gdc_fnc_urlfetch)
 1. [GDC_fnc_urlFetchSimple](#gdc_fnc_urlfetchsimple)
 1. [GDC_fnc_waitUntilPlayerInMarker](#gdc_fnc_waituntilplayerinmarker)
@@ -33,114 +34,147 @@ Ici, on fait spawn un groupe de 8 unités dont le leader du groupe est de classn
 
 ## GDC_fnc_getInventoryBriefing
 
-	/*
-		Author: TECAK, Mystery, Sparfell
+```
+/*
+	Author: TECAK, Mystery, Sparfell
 
-		Description:
-		get the string for fn_inventoryBriefing.sqf
+	Description:
+	get the string for fn_inventoryBriefing.sqf
 		
-		Parameter(s):
-			OBJECT : unit we need the inventory from
+	Parameter(s):
+		OBJECT : unit we need the inventory from
 
-		Returns:
-		STRING : 
-	*/
+	Returns:
+	STRING : 
+*/
+```
 
 Cette fonction retourne un texte contenant l'inventaire de l'unité prévue pour être montré dans un briefing. Exécutée en post-init chez tous les joueurs, elle peut être utilisée pour afficher l'inventaire d'une IA.
 
 ## GDC_fnc_getPositionsFromReference
 **Eden seulement**
 
-	/*
-		Author: Shinriel
+```
+/*
+	Author: Shinriel
 
-		Description:
-		TO BE USED FROM EDEN!
-		Use in the debug console in the editor to generate in your clipboard all units or objects, their type, their position and their azimute.
+	Description:
+	TO BE USED FROM EDEN!
+	Use in the debug console in the editor to generate in your clipboard all units or objects, their type, their position and their azimute.
 
-		["CUP_I_GUE_Soldier_AKM", [56.8,23.74,5.99855], 240.725]
-		["CUP_I_GUE_Soldier_MG", [43.4,70.73,6.0013], 71.0722]
-		["billboard", [15.1,66.27,10.75], 193.479]
+	["CUP_I_GUE_Soldier_AKM", [56.8,23.74,5.99855], 240.725]
+	["CUP_I_GUE_Soldier_MG", [43.4,70.73,6.0013], 71.0722]
+	["billboard", [15.1,66.27,10.75], 193.479]
 
 
-		To point the right object, you should debug this: "nearestobject screenToWorld getMousePosition;"
-		And execute the method "call GDC_fnc_getPositionsFromReference"
+	To point the right object, you should debug this: "nearestobject screenToWorld getMousePosition;"
+	And execute the method "call GDC_fnc_getPositionsFromReference"
 
-		Parameter(s):
-		nothing
+	Parameter(s):
+	nothing
 
-		Returns:
-		nothing
-	*/
+	Returns:
+	nothing
+*/
+```
 
 ## GDC_fnc_hasKindOfRadio
 
-	/*
-		Author: Sparfell
+```
+/*
+	Author: Sparfell
 
-		Description:
-		Check if player one of the specified types of radios including those mounted on vehicle racks
-		Same as acre_api_fnc_hasKindOfRadio but with racks compatibility
+	Description:
+	Check if player one of the specified types of radios including those mounted on vehicle racks
+	Same as acre_api_fnc_hasKindOfRadio but with racks compatibility
 
-		Parameter(s):
-			STRING OR ARRAY[string] - radio classes
+	Parameter(s):
+		STRING OR ARRAY[string] - radio classes
 
-		Returns:
-		BOLEAN
+	Returns:
+	BOLEAN
 
-		Example :
-		[["ACRE_PRC117F","ACRE_PRC77"]] call GDC_fnc_hasKindOfRadio
-		["ACRE_PRC148"] call GDC_fnc_hasKindOfRadio
-	*/
+	Example :
+	[["ACRE_PRC117F","ACRE_PRC77"]] call GDC_fnc_hasKindOfRadio
+	["ACRE_PRC148"] call GDC_fnc_hasKindOfRadio
+*/
+```
+
+## GDC_fnc_posToGrid
+
+```
+/**
+ * @name posToGrid
+ * Extend mapGridPosition command engine for X digits grid map.
+ * 
+ * @param {object, group, location, array, string} [_object = player].
+ * @param {number} [_number_digits = 3], Number of grid coordinates ("_number_digits" digits for each axis), 6 digits max.
+ * @param {string} [_separator = ""], Symbol used to separate the x-grid and y-grid coordinates.
+ *
+ * @returns {string} grid coordinates.
+ *
+ * @author Migoyan, based on Karel Moricky's function BIS_fnc_gridToPos (For recovering offsets part).
+ */
+```
+
+Le séparateur peut être de longueur ou symbole voulue (UTF-8).
+
+Exemple : `[player, 3, '-'] call GDC_fnc_posToGrid;` retournera `XXX-YYY`.
 
 ## GDC_fnc_urlFetch
 
-	/*
-		Description:
-			Make a call to an url
-			[URL, { Function }] call GDC_fnc_urlFetch;
+```
+/*
+	Description:
+		Make a call to an url
+		[URL, { Function }] call GDC_fnc_urlFetch;
 
-		Author & Source: http://killzonekid.com/arma-scripting-tutorials-url_fetch-callback/
+	Author & Source: http://killzonekid.com/arma-scripting-tutorials-url_fetch-callback/
 
-		Parameter(s):
-			0 : URL
-			1 : Callback ( parameters [_fromUrl, _result] )
+	Parameter(s):
+		0 : URL
+		1 : Callback ( parameters [_fromUrl, _result] )
 
-		Returns:
-			string: Return nothing
-	*/
+	Returns:
+		string: Return nothing
+*/
+```
 
 ## GDC_fnc_urlFetchSimple
 
-	/*
-		Description:
-			Make a call to an url
-			http://127.0.0.1 call GDC_fnc_urlFetch;
+```
+/*
+	Description:
+		Make a call to an url
+		http://127.0.0.1 call GDC_fnc_urlFetch;
 
-		Parameter(s):
-			0 : URL
+	Parameter(s):
+		0 : URL
 
-		Returns:
-			string: Return the result of the url call
-	*/
+	Returns:
+		string: Return the result of the url call
+*/
+```
 
 ## GDC_fnc_waitUntilPlayerInMarker
 
-	/*
-		Description:
-			Preset for a waitUntil, usesful to create a trigger that wait for players on a marker
+```
+/*
+	Description:
+		Preset for a waitUntil, usesful to create a trigger that wait for players on a marker
 
-			To be call from only one source. You could call it from HC ou server for example.
+		To be call from only one source. You could call it from HC ou server for example.
 
-			[] spawn {
-				["_mkr_objective_1"] call GDC_fnc_waitUntilPlayerInMarker;
-				// Do what you want, when player are in the area
-			};
+		[] spawn {
+			["_mkr_objective_1"] call GDC_fnc_waitUntilPlayerInMarker;
+			// Do what you want, when player are in the area
+		};
 
-		Parameter(s):
-			0 : STRING - Marker area where the player have to go
-			1 : (OPTIONAL) NUMBER - Time to wait between 2 checks
+	Parameter(s):
+		0 : STRING - Marker area where the player have to go
+		1 : (OPTIONAL) NUMBER - Time to wait between 2 checks
 
-		Returns:
-			Nothing
-	*/
+	Returns:
+		Nothing
+*/
+```

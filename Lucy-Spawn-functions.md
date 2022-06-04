@@ -1,7 +1,7 @@
 ## GDC_fnc_lucySpawnGroupInf
 
 Exemple
-```cpp
+```sqf
 inf_group1 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander", "CUP_O_TK_INS_Commander"]] call GDC_fnc_lucySpawnGroupInf;
 ```
 
@@ -22,7 +22,7 @@ inf_group1 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander"
 ## GDC_fnc_lucySpawnVehicle
 **/!\ Important :** Lucy utilise une position temporaire de spawn définie par un marker. Le marker par défaut est `"mkr_spawn_static_unit"` (voir [init](https://github.com/GdC-Framework/GdC_lib/wiki/Lucy-global-functions#gdc_fnc_lucyinit)). Or si ce marker n'est pas défini dans votre mission (ou écrasé par le votre) Arma retourne la position [0, 0, 0] par défaut ce qui correspond, pour la plupart des cartes, à apparaître au dessus de la mer (Altis par exemple). Votre véhicule a donc une chance d'avoir le moteur détruit par l'eau et de ne pas démarrer. **Pensez donc à définir ce marker.**
 
-```cpp
+```sqf
 _veh = [
 	getMarkerPos "mkr_group_vehicle",
 	west, 
@@ -55,12 +55,12 @@ _veh = [
 
 ## GDC_fnc_lucySpawnStaticInf
 
-```cpp
+```sqf
 ["CUP_O_TK_INS_Commander", [[22956.5,18882.3,8.84036,33.027],[22965,18876.1,8.83073,33.027],[22959.9,18873.4,5.32645,199.545]], EAST] call GDC_fnc_lucySpawnStaticInf;
 ```
 
 Pour avoir les positions, posez vos unités dans l'éditeur. Sélectionnez plusieurs unités et lancez le script suivant dans la console de debug de l'éditeur. Vous n'aurez plus qu'à copier les positions qui seront mis dans votre presse papier directement.
-```cpp
+```sqf
 _PosDirArray = [];
     { 
     _veh = _x; 
@@ -102,7 +102,7 @@ _PosDirArray = [];
 
 ## GDC_fnc_lucySpawnGroupInfParadrop
 
-```cpp
+```sqf
 _group = [
 	[7922.06,8749.33,0],[7918.08,10156,0],[7898.99,13329.8,0],
 	blufor,["B_T_VTOL_01_infantry_F","B_T_Helipilot_F",300],

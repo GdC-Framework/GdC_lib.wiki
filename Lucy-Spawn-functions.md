@@ -53,6 +53,33 @@ _veh = [
 	An array which contains: [New group created, New vehicle created]
 ```
 
+## GDC_fnc_lucySpawnWithoutCollision
+Cette fonction spawn un véhicule en évitant la collision avec un véhicule déjà présent. Utile pour faire apparaître une série de véhicule sans qu'il explosent les uns sur les autres. Pour un bon fonctionnement, définissez plusieurs points de spawn.
+Résumé du fonctionnement : La fonction choisit aléatoirement un des points de spawn, si celui si est occupé elle refait une sélection aléatoire. Le MM doit donc veiller à ce que les points de spawn soient dégagés pour éviter une boucle infinie.
+```sqf
+_veh =  [
+	[marker_0, [100,500,0], unit_0, group_0],
+	[west, "rhs_btr80_msv", ["rhs_msv_armoredcrew","rhs_msv_armoredcrew","rhs_msv_armoredcrew"]],
+	30
+] call GDC_fnc_lucySpawnWithoutCollision;
+```
+
+```js
+/**
+ * @brief Function spawning AI vehicules with Lucy functions without collisions.
+ *
+ * @param {Array} _positions, elements can be Arrays, Objects, Groups, Locations and Strings. (see BIS_fnc_position)
+ * @param {Array} [_param_to_lucy] - list of the parameters of GDC_fnc_lucySpawnVehicle function (use the order of lucySpawnVehicle function).
+ * @param {number} [_safe_zone = 10] -  radius of the safe zone around the spawn waypoint where the function check for other vehicle.
+ *
+ * @returns {Array} - #0 unit group, #1 vehicle.
+ * @author Migoyan
+ *
+ * @note GDC_fnc_lucySpawnVehicle eat [position, side, "classname", crew, orientation], reduce the array to [side, "classname", crew, orientation] for this function to work
+ * or give a dummy param.
+ */
+```
+
 ## GDC_fnc_lucySpawnStaticInf
 
 ```sqf

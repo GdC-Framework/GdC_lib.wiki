@@ -82,7 +82,6 @@ inf_group2 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander"
 
 
 ```cpp
-/*
 	Author: Mystery
 
 	Description:
@@ -102,7 +101,6 @@ inf_group2 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander"
 
 	Returns:
 	Nothing
-*/
 ```
 
 ## GDC_fnc_lucyGroupRandomPatrolFixPoints

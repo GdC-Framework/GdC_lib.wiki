@@ -82,16 +82,27 @@ inf_group2 = [getMarkerPos "mkr_group_inf", UNIT_SIDE, ["CUP_O_TK_INS_Commander"
 
 
 ```cpp
+/*
+	Author: Mystery
+
 	Description:
 	Create an infinite random patrol for a group with defined points or in an area.
 
 	Parameter(s):
 		0 : GROUP - group
-        1 : OBJECT - Area marker name or an array of positions (they will be selected randomly)
+        1 : STRING/ARRAY - Area marker name or an array of positions (they will be selected randomly)
+            STRING : Marker name
+            ARRAY : List of position OR List of marker name
         2 (optional): ARRAY - Array of group move & combat parameters - Default : ["MOVE", "LIMITED", "SAFE", "RED", "COLUMN"]
+        3 (optional): ARRAY - Blacklist, only compatible if the 1) parameter is used as Marker name. This array must contain
+            Object - trigger
+            String - marker name or special tags names: "water" - exclude water, "ground" - exclude land
+            Array - in format [center, radius] or [center, [a, b, angle, rect]]
+            Location - location.
 
 	Returns:
 	Nothing
+*/
 ```
 
 ## GDC_fnc_lucyGroupRandomPatrolFixPoints

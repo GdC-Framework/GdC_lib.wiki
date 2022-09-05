@@ -154,7 +154,7 @@ _group = [
 	[The group which will be paradropped, the plane group]
 ```
 
-## GDC_fnc_lucySpawnGroupInfParadrop
+## GDC_fnc_lucySpawnRandomPatrols
 
 ```sqf
 _group = [

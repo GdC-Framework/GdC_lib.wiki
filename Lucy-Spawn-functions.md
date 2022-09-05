@@ -153,3 +153,35 @@ _group = [
 	Returns:
 	[The group which will be paradropped, the plane group]
 ```
+
+## GDC_fnc_lucySpawnGroupInfParadrop
+
+```sqf
+_group = [
+	["mkr_patrol"],
+	["water"],
+	12,
+	[4, 7, 13],
+	east,
+	"CUP_O_INS_Soldier",
+	["MOVE", "UNCHANGED", "SAFE", "YELLOW", "COLUMN"]
+] call GDC_fnc_lucySpawnRandomPatrols;
+```
+
+```ts
+/**
+ * @brief Fully randomized spawns and group size of patrols inside given positions using Lucy. Randomize loadouts inside <*.sqf> loaded into Lucy
+ * for complete randomization.
+ *
+ * @param {Array} _positions, elements can be Arrays, Objects, Groups, Locations and Strings. (see BIS_fnc_position).
+ * @param {Array} [_blacklist = ["water"]], blacklisted position. (see BIS_fnc_position)
+ * @param {Number} [_numbers = 10], number of patrol
+ * @param {Arrays} [_size = [4, 8, 13]], Random sizes of patrols, Array [min,mid,max] (Gaussian distribution). Max is excluded (floored result).
+ * @param {Side} [_side = east], side of patrols.
+ * @param {String} [_classname = "O_Soldier_F"], Classname of units spawned.
+ * @param {Array} [_patrol_params = ["MOVE", "UNCHANGED", "SAFE", "NO CHANGE", "COLUMN"]], parameters of the patrols. (see GDC_fnc_lucyGroupRandomPatrol)
+ *
+ * @returns {Array} - All groups spawned.
+ * @author Migoyan
+ */
+```

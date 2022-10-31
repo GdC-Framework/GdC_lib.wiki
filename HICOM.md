@@ -8,18 +8,18 @@ Pour cela, il faut aller dans le menu "paramètres" de la barre des outils de 3D
 Dans le menu qui s'ouvre il faut sélectionner "ACE Zeus" dans le menu déroulant et désactiver l'option "ace_zeus_autoAddObjects" comme dans l'image ci-dessous.  
 Fermer le menu en cliquant sur "OK".  
 
-![](https://github.com/GdC-Framework/GdC_lib/blob/zeushicom/images/tuto_hicom/tuto_1.jpg)
+![](https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_1.jpg)
 
 ### 2/ Placer une logique de jeu et lui donner un nom.
 Dans l'exemple ci-dessous la logique de jeu est nommée "cpc_hicom_logic_1".  
 
-![](https://github.com/GdC-Framework/GdC_lib/blob/zeushicom/images/tuto_hicom/tuto_2.jpg)
-![](https://github.com/GdC-Framework/GdC_lib/blob/zeushicom/images/tuto_hicom/tuto_3.jpg)
+![](https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_2.jpg)
+![](https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_3.jpg)
 
 ### 3/ Synchroniser la logique de jeu avec les objets que le HICOM peut contrôler.  
 Dans l'exemple ci-dessous le HICOM contrôle deux groupes d'infanterie, un véhicule blindé et un camion vide (pour éventuellement transporter l'infanterie).  
 
-https://github.com/GdC-Framework/GdC_lib/blob/zeushicom/images/tuto_hicom/tuto_4.jpg
+https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_4.jpg
 
 ### 4/ Appeler la fonction gdc_fnc_zeushicom
 Copier le code ci-dessous dans le fichier "init.sqf" de votre mission.
@@ -61,7 +61,7 @@ Header de la fonction :
 # Conseils
 * Changer le nom des groupes qui sont sous le contrôle du HICOM pour lui simplifier la vie.  
 
-![](https://github.com/GdC-Framework/GdC_lib/blob/zeushicom/images/tuto_hicom/tuto_5.jpg)
+![](https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_5.jpg)
 
 * Éventuellement augmenter le skill des IA du HICOM (sauf dans le cas d'un HICOM vs joueurs).  
 # Autres options

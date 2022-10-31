@@ -11,7 +11,7 @@ Fermer le menu en cliquant sur "OK".
 ![](https://github.com/GdC-Framework/GdC_lib/blob/zeushicom/images/tuto_hicom/tuto_1.jpg)
 
 ### 2/ Placer une logique de jeu et lui donner un nom.
-Dans l'exemple ci-dessous la logique de jeu est nommée "cpc_hicom_logic".  
+Dans l'exemple ci-dessous la logique de jeu est nommée "cpc_hicom_logic_1".  
 
 ![](https://github.com/GdC-Framework/GdC_lib/blob/zeushicom/images/tuto_hicom/tuto_2.jpg)
 ![](https://github.com/GdC-Framework/GdC_lib/blob/zeushicom/images/tuto_hicom/tuto_3.jpg)
@@ -28,7 +28,7 @@ Et régler ses paramètres selon les besoins de la mission (voir l'exemple ci-de
 ## Paramétrer gdc_fnc_zeushicom 
 	[
 		[
-			["Commandement OTAN",cpc_hicom_logic] // un array contenant le nom du HICOM tel qu'il appraitra dans le menu ACE et le nom de la logique de jeu de ce HICOM
+			["Commandement OTAN",cpc_hicom_logic_1] // un array contenant le nom du HICOM tel qu'il appraitra dans le menu ACE et le nom de la logique de jeu de ce HICOM
 		],
 		"ACRE_PRC148", // item qui doit être dans l'inventaire du joueur pour accéder au HICOM
 		true, // activation du BFT pour les groupes du HICOM

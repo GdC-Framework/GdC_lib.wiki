@@ -23,7 +23,7 @@ Dans l'exemple ci-dessous la logique de jeu est nommée "cpc_hicom_logic_1".
 ## 3/ Synchroniser la logique de jeu avec les objets que le HICOM peut contrôler.  
 Dans l'exemple ci-dessous le HICOM contrôle deux groupes d'infanterie, un véhicule blindé et un camion vide (pour éventuellement transporter l'infanterie).  
 
-https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_4.jpg
+![](https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_4.jpg)
 
 ## 4/ Appeler et paramétrer  la fonction gdc_fnc_zeushicom
 Copier le code ci-dessous dans le fichier "init.sqf" de votre mission.  

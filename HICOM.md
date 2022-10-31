@@ -1,31 +1,35 @@
 # Introduction 
 Le HICOM est un système de commandement de groupes d'IA sans omniscience via l'interface Zeus.  
 Il est possible l'activer au sein d'une mission COOP classique dans laquelle un ou plusieurs joueurs auraient le commandement de groupes d'IA alliées, ou bien de l'activer pour une mission HICOM (HC) dans laquelle un joueur contrôle les groupes d'IA que doivent affronter les autres joueurs. 
+
+Liens vers le code :  
+https://github.com/GdC-Framework/GdC_lib/tree/master/gdc_lib_main/functions/gdc_zeushicom  
+https://github.com/GdC-Framework/GdC_lib/tree/master/gdc_lib_main/functions/gdc_opfortracker
+
 # Mettre le HICOM dans une mission 
-## Pré-requis 
-### 1/ Désactiver l'option ACE qui ajoute automatiquement tous les objets de la mission au Zeus.  
+## 1/ Désactiver l'option ACE qui ajoute automatiquement tous les objets de la mission au Zeus.  
 Pour cela, il faut aller dans le menu "paramètres" de la barre des outils de 3DEN et cliquer sur "options des addons".  
 Dans le menu qui s'ouvre il faut sélectionner "ACE Zeus" dans le menu déroulant et désactiver l'option "ace_zeus_autoAddObjects" comme dans l'image ci-dessous.  
 Fermer le menu en cliquant sur "OK".  
 
 ![](https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_1.jpg)
 
-### 2/ Placer une logique de jeu et lui donner un nom.
+## 2/ Placer une logique de jeu et lui donner un nom.
 Dans l'exemple ci-dessous la logique de jeu est nommée "cpc_hicom_logic_1".  
 
 ![](https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_2.jpg)
 ![](https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_3.jpg)
 
-### 3/ Synchroniser la logique de jeu avec les objets que le HICOM peut contrôler.  
+## 3/ Synchroniser la logique de jeu avec les objets que le HICOM peut contrôler.  
 Dans l'exemple ci-dessous le HICOM contrôle deux groupes d'infanterie, un véhicule blindé et un camion vide (pour éventuellement transporter l'infanterie).  
 
 https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_4.jpg
 
-### 4/ Appeler la fonction gdc_fnc_zeushicom
-Copier le code ci-dessous dans le fichier "init.sqf" de votre mission.
-Et régler ses paramètres selon les besoins de la mission (voir l'exemple ci-dessous).  
+## 4/ Appeler et paramétrer  la fonction gdc_fnc_zeushicom
+Copier le code ci-dessous dans le fichier "init.sqf" de votre mission.  
+Et régler ses paramètres selon les besoins de la mission.  
+Seul le premier paramètre est obligatoire.  
 
-## Paramétrer gdc_fnc_zeushicom 
 	[
 		[
 			["Commandement OTAN",cpc_hicom_logic_1] // un array contenant le nom du HICOM tel qu'il appraitra dans le menu ACE et le nom de la logique de jeu de ce HICOM
@@ -38,7 +42,6 @@ Et régler ses paramètres selon les besoins de la mission (voir l'exemple ci-de
 		true // si true le HICOM a accès à moins d'options dans zeus (ne désactiver que pour des cas particuliers)
 	] call gdc_fnc_zeushicom;
 
-Seul le premier paramètre est obligatoire.  
 Header de la fonction :  
 
 	Author: Sparfell

@@ -40,9 +40,9 @@ Pour activer PLUTO vous devez exécuter la fonction _**GDC_fnc_pluto**_ là où 
 Par exemple si vous avez placé vos IA directement dans l'éditeur, les IA seront sur le serveur. Vous pouvez donc exécuter la fonction dans le fichier `initserver.sqf`.  
 Si vous faites spawn vos IA par script sur le Headless Client, la fonction doit être exécutée sur le HC.  
 
-Pour exécuter la fonction en utilisant les paramètres par défaut, utilisez la ligne de script ci-dessous en modifiant le paramètre en fonction du camp de vos unités IA (blufor,opfor,independent) :  
+Pour exécuter la fonction en utilisant les paramètres par défaut, utilisez la ligne de script ci-dessous en modifiant le paramètre en fonction des camps de vos unités IA (blufor,opfor,independent) :  
 ```sqf
-[opfor] call GDC_fnc_pluto;
+[[opfor]] call GDC_fnc_pluto;
 ``` 
 
 Le comportement de PLUTO dépend d'un certain nombre de paramètres qui peuvent être modifiés de manière globale et au cas par cas. Les paramètres globaux utilisent des valeurs par défaut s'ils ne sont pas définis par le créateur de missions.
@@ -51,7 +51,7 @@ Si un paramètre est défini au cas par cas pour une unité, le paramètre globa
 Pour exécuter la fonction en modifiant les paramètres par défaut globaux utilisez les lignes de code ci-dessous et modifiez les paramètres à votre convenance.  
 ```SQF
 [
-	independent,		//0 camp
+	[independent],		//0 camps
 	[1000,2000,6000],	//1 revealRange [man,land,air]
 	[1500,2000,3000],	//2 sensorRange [man,land,air]
 	120,			//3 QRFtimeout
@@ -63,7 +63,7 @@ Pour exécuter la fonction en modifiant les paramètres par défaut globaux util
 	[0,40,100]		//9 ARTYerror [min,mid,max]
 ] call GDC_fnc_pluto;
 ```
-0. **side** : Le camp affecté par PLUTO (blufor,opfor,independent)
+0. **side** : Les camps affectés par PLUTO (blufor,opfor,independent). ex: [opfor,independent]
 1. **revealRange** : la distance max entre un groupe IA et un contact ennemi pour que le contact soit révélé au groupe en fonction du type de groupe IA [piéton,véhicule,aéronef].
 2. **sensorRange** : la distance max entre un groupe IA et un contact ennemi pour que le groupe IA donne l'information à PLUTO en fonction du type de groupe IA [piéton,véhicule,aéronef]. _A ne modifier que pour des cas particuliers_.
 3. **QRFtimeout** : temps (en secondes) d'attente minimum entre deux ordres de QRF pour un même groupe IA. Ce paramètre indique aussi le temps minimum avant que la première QRF de la mission ne puisse se déclencher.
@@ -103,6 +103,7 @@ Les paramètres qui peuvent être définis au cas par cas sont les suivants :
 - "**PLUTO_ARTYROUNDS**" : Nombre de coups tirés [min,moy,max].
 - "**PLUTO_ARTYDELAY**" : Temps en secondes [min,moy,max].
 - "**PLUTO_ARTYERROR**" : Distance en mètres [min,moy,max].
+- "**PLUTO_ARTYAMMOTYPE**" : Type de munitions  ["magazine_classname"].
 
 ## Divers : 
 ### Debug : 
@@ -118,10 +119,10 @@ gdc_plutoRun = false;
 ### La méthode simple :
 Houla c'est trop compliqué ! Tu peux faire la même en plus simple STP ?  
 Si vous ne voulez pas vous prendre la tête, il suffit de copier les lignes de code ci-dessous dans le init.sqf de votre mission pour activer la fonctionnalité de base de PLUTO (les groupes IA se communiquent les contacts ennemis repérés) :  
-Il faut quand même mettre le bon camp en paramètre hein...
+Il faut quand même mettre les bons camps en paramètre hein...
 ```sqf
 if (isServer) then {
-	[opfor] call GDC_fnc_pluto;
+	[[opfor]] call GDC_fnc_pluto;
 };
 ```
 ### Presse papier :
@@ -140,4 +141,5 @@ Quelques lignes à copier coller dans votre mission pour régler les paramètres
 (group this) setVariable ["PLUTO_ARTYDELAY",[20,30,60]];
 (group this) setVariable ["PLUTO_ARTYROUNDS",[1,2,4]];
 (group this) setVariable ["PLUTO_ARTYERROR",[0,40,100]];
+(group this) setVariable ["PLUTO_ARTYAMMOTYPE","DEFAULT"];
 ```

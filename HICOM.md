@@ -10,9 +10,13 @@ https://github.com/GdC-Framework/GdC_lib/tree/master/gdc_lib_main/functions/gdc_
 ## 1/ Désactiver l'option ACE qui ajoute automatiquement tous les objets de la mission au Zeus.  
 Pour cela, il faut aller dans le menu "paramètres" de la barre des outils de 3DEN et cliquer sur "options des addons".  
 Dans le menu qui s'ouvre il faut sélectionner "ACE Zeus" dans le menu déroulant et désactiver l'option "ace_zeus_autoAddObjects" comme dans l'image ci-dessous.  
-Fermer le menu en cliquant sur "OK".  
 
 ![](https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_1.jpg)
+## 2/ Régler les paramètres de ACRE Zeus de la mission au Zeus.  
+Dans le même menu que précédemment, il faut sélectionner "ACRE2 Zeus" dans le menu déroulant et régler les paramètres comme dans l'image ci-dessous.  
+
+![](https://cdn.discordapp.com/attachments/976228128156446731/1092880667630649384/image.png)  
+Fermer le menu en cliquant sur "OK".   
 
 ## 2/ Placer une logique de jeu et lui donner un nom.
 Dans l'exemple ci-dessous la logique de jeu est nommée "cpc_hicom_logic_1".  

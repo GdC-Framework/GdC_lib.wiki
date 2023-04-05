@@ -15,7 +15,7 @@ Dans le menu qui s'ouvre il faut sélectionner "ACE Zeus" dans le menu déroulan
 ## 2/ Régler les paramètres de ACRE Zeus de la mission au Zeus.  
 Dans le même menu que précédemment, il faut sélectionner "ACRE2 Zeus" dans le menu déroulant et régler les paramètres comme dans l'image ci-dessous.  
 
-![](https://cdn.discordapp.com/attachments/976228128156446731/1092880667630649384/image.png)  
+![](https://github.com/GdC-Framework/GdC_lib/blob/master/images/tuto_hicom/tuto_1b.jpg)  
 Fermer le menu en cliquant sur "OK".   
 
 ## 2/ Placer une logique de jeu et lui donner un nom.

@@ -60,7 +60,8 @@ Pour exécuter la fonction en modifiant les paramètres par défaut globaux util
 	240,			//6 ARTYtimeout
 	[20,30,60],		//7 ARTYdelay [min,mid,max]
 	[1,2,4],		//8 ARTYrounds [min,mid,max]
-	[0,40,100]		//9 ARTYerror [min,mid,max]
+	[0,40,100],		//9 ARTYerror [min,mid,max]
+	[1000,300]		//10 hearingRange [non suppressed, suppressed]
 ] call GDC_fnc_pluto;
 ```
 0. **side** : Les camps affectés par PLUTO (blufor,opfor,independent). ex: [opfor,independent]
@@ -73,6 +74,7 @@ Pour exécuter la fonction en modifiant les paramètres par défaut globaux util
 7. **ARTYdelay** : délai entre le moment où l'ordre de frappe d'artillerie est donné et le moment où celle-ci est effectivement tirée [min,moy,max]. Éviter les temps supérieurs à ARTYtimeout.
 8. **ARTYrounds** : Nombre de coups tirés par l'artillerie à chaque ordre de frappe [min,moy,max].
 9. **ARTYerror** : Erreur de tir possible de l'artillerie. Distance en mètres entre la position du contact et la position ciblée par l'artillerie [min,moy,max]. Le réglage par défaut convient bien pour une artillerie de type mortier.
+10. **hearingRange** : Distance à laquelle les IAs entendent les tirs non suppressés et suppressés.
 
 ## Attribuer une tâche spéciale
 Pour attribuer une tâche spéciale à un groupe il faut définir la variable "**PLUTO_ORDER**" pour le groupe en question.  

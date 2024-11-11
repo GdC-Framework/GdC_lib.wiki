@@ -23,20 +23,28 @@ Définir à la main les propriétés (texte type couleur) du marqueur attaché �
 
 
 ## Header
-	Author: Morbakos & Sparfell
 
-	Description:
-	Main function for BFT (Blue Force Tracker) system. Generates ACE selfaction and the per frame handler that updates marker's positions.
+```sqf
+/**
+ * @brief Initialize BFT on current machine.
+ *
+ * @param {String} [_itemcondition = itemMap] Item giving access to BFT.
+ * @param {Array} [_otherObjects = []] objects that should appear on BFT
+ * devices.
+ * @param {Number} [_interval = 5] BFT refresh interval.
+ * @param {Boolean} [_3DBFT = false] Activate 3D BFT.
+ *
+ * @return true on completed
+ *
+ * @author: Migoyan, based on Sparfell & Morbakos work.
+ */
+```
 
-	Parameter(s):
-		STRING (optionnal) : classname of the item that should be in player's inventory in order to see and add BFT markers (default="itemmap")
-		ARRAY of OBJECTS (optionnal) : list of objects that should have a marker attached even if they do not carry the item defined in the first parameter (default=[])
-		NUMBER (optionnal) : time in seconds for refresh interval for markers' position (lower value may affect performances) (default=5)
+Les paramètres peuvent être ajustés par client en modifiant les variables suivantes
 
-	Returns:
-	nothing
-
-	Marker settings can be modified by hande using (this being vehicle/unit with a marker attached)
-		this setVariable ["gdc_bft_markertext","mymarkertext"];
-		this setVariable ["gdc_bft_markertype",["mymarkertype",0]];
-		this setVariable ["gdc_bft_markercolor",["mymarkercolor",0]];
+```sqf
+gdc_bftItemCondition = _itemcondition;
+gdc_bftOtherObjects = _otherObjects;
+gdc_bftInterval = _interval;
+gdc_3DBFT = _3DBFT;
+```

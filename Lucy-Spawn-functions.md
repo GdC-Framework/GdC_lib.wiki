@@ -215,7 +215,7 @@ _group = [
 ```
 
 ## GDC_fnc_lucySpawnRandomGarnison
-```cpp
+```doxygen
 /**
  * @brief Spawn a random garnison on given area
  *

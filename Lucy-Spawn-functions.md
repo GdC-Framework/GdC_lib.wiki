@@ -194,3 +194,40 @@ _group = [
  * @author Migoyan
  */
 ```
+
+## GDC_fnc_lucySpawnRandomBuildingPos
+```sqf
+/**
+ * @brief Spawn a specified number of units within a building. Exterior units
+ * should face away from the building.
+ *
+ * Parameters :
+ * @param {Array} _buildings, List of buildings.
+ * @param {Number} _unitNumber, Number of spawned units.
+ * @param {Side} _side, of unit spawned.
+ * @param {Array} _unit_ai_disable, List of AI functionnalities to be disabled.
+ *
+ * @returns {Array} list of units
+ *
+ * @author Migoyan
+ *
+ */
+```
+
+## GDC_fnc_lucySpawnRandomGarnison
+```sqf
+/**
+ * @brief Spawn a random garnison on given area
+ *
+ * @param {String|Location} [_area = locationNull], marker and location area
+ * @param {Number} [_unitNumbers = 0], number of units
+ * @param {Side} [_side = east], side of patrols
+ * @param {String} [_classname = "O_Soldier_F"], Classname of units spawned
+ * @param {Array} [_excludeBuildings = []], Building to exclude from spawning
+ *
+ * @returns {Array} - list of units spawned
+ * @author Migoyan
+ */
+```
+
+Fonction basée sur `GDC_fnc_lucySpawnRandomBuildingPos` pour l'étendre à des villes ou des zones définies par un marker.

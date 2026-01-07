@@ -177,7 +177,7 @@ _group = [
 ] call GDC_fnc_lucySpawnRandomPatrols;
 ```
 
-```cpp
+```ts
 /**
  * @brief Fully randomized spawns and group size of patrols inside given positions using Lucy. Randomize loadouts inside <*.sqf> loaded into Lucy
  * for complete randomization.
@@ -196,7 +196,7 @@ _group = [
 ```
 
 ## GDC_fnc_lucySpawnRandomBuildingPos
-```cpp
+```ts
 /**
  * @brief Spawn a specified number of units within a building. Exterior units
  * should face away from the building.
@@ -215,7 +215,7 @@ _group = [
 ```
 
 ## GDC_fnc_lucySpawnRandomGarnison
-```doxygen
+```ts
 /**
  * @brief Spawn a random garnison on given area
  *
